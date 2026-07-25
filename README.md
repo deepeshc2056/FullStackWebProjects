@@ -6,7 +6,7 @@ Welcome to my **Web Projects Collection** repository. This repository contains a
 
 ## 📌 About
 
-This repository serves as a centralized collection of my web development projects. It includes websites and web applications built using different technologies such as HTML, CSS, JavaScript, PHP, MySQL, Bootstrap, Tailwind CSS, and other modern web development tools.
+This repository serves as a centralized collection of my web development projects. It includes websites and web applications built using different technologies such as HTML, CSS, JavaScript, PHP, MySQL, Bootstrap, Tailwind CSS, React, Python, Node.js, and MongoDB.
 
 The purpose of this repository is to:
 
@@ -19,11 +19,11 @@ The purpose of this repository is to:
 ---
 
 # 📂 Repository Structure
-
 ```
 WebProjects/
 │
 ├── KisanSathi/
+├── Personal-Portfolio/
 └── README.md
 ```
 
@@ -36,12 +36,13 @@ Each project is contained in its own folder with its respective source code and 
 | Project | Description | Status |
 |----------|-------------|--------|
 | 🌱 KisanSathi | Organic Farming Educational Website | ✅ Completed |
+| 👨‍💻 Personal Portfolio | A responsive portfolio website showcasing my skills, projects, education, and contact information | ✅ Completed |
 
 ---
 
 # 🛠️ Technologies Used
 
-### Frontend
+## Frontend
 
 - HTML5
 - CSS3
@@ -50,19 +51,19 @@ Each project is contained in its own folder with its respective source code and 
 - Tailwind CSS
 - React
 
-### Backend
+## Backend
 
 - PHP
 - Node.js
 - Express.js
 - Python
 
-### Database
+## Database
 
 - MySQL
 - MongoDB
 
-### Tools
+## Tools
 
 - Visual Studio Code
 - Git
@@ -72,7 +73,7 @@ Each project is contained in its own folder with its respective source code and 
 
 ---
 
-# 📖 Featured Project
+# 📖 Featured Projects
 
 ## 🌱 KisanSathi
 
@@ -94,16 +95,36 @@ Each project is contained in its own folder with its respective source code and 
 
 ---
 
+## 👨‍💻 Personal Portfolio
+
+My **Personal Portfolio** is a modern and responsive website designed to showcase my profile as an IT student and web developer. It highlights my technical skills, featured projects, educational background, certifications, achievements, and contact information.
+
+### Features
+
+- Modern & Responsive Design
+- About Me Section
+- Skills Showcase
+- Project Portfolio
+- Education Timeline
+- Contact Form
+- Resume Download
+- Social Media Links
+- Clean User Interface
+- Mobile-Friendly Layout
+
+---
+
 # 📈 Future Projects
 
 - AI Agriculture Projects
 - IoT Projects
 - Machine Learning Applications
 - Full Stack Applications
-- Portfolio Websites
 - PHP & MySQL Systems
 - React Projects
 - Python Web Applications
+- E-Commerce Websites
+- AI-Powered Web Applications
 
 ---
 
@@ -121,6 +142,12 @@ Example:
 
 ```bash
 cd WebProjects/KisanSathi
+```
+
+or
+
+```bash
+cd WebProjects/Personal-Portfolio
 ```
 
 Open the project in your preferred code editor.
@@ -143,7 +170,7 @@ This repository is licensed under the MIT License.
 
 **Deepesh Chaudhary**
 
-IT Student | Web Developer | Technology Enthusiast
+IT Student • Web Developer • Technology Enthusiast
 
 ---
 
@@ -151,7 +178,7 @@ IT Student | Web Developer | Technology Enthusiast
 
 If you find these projects helpful or interesting, consider giving this repository a **⭐ Star** on GitHub.
 
-It motivates me to continue learning and building more projects.
+It motivates me to continue learning and building more innovative web applications and open-source projects.
 
 ---
 
