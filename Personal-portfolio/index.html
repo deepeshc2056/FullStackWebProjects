@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Basic -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Deepesh Chaudhary | Web Developer & IoT Enthusiast</title>
+
+  <!-- SEO -->
+  <meta name="description"
+    content="Portfolio of Deepesh Chaudhary, an IT enthusiast and Web Developer focused on React and IoT solutions.">
+  <meta name="keywords" content="Deepesh Chaudhary, Web Developer, IoT, React, Portfolio, Nepal">
+  <meta name="author" content="Deepesh Chaudhary">
+  <meta name="robots" content="index, follow">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#0077b6">
+  <meta name="msapplication-TileColor" content="#0077b6">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Deepesh Chaudhary | Portfolio">
+  <meta property="og:description" content="Building modern web experiences & exploring IoT solutions.">
+  <meta property="og:image" content="profile.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <!-- Assets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    ...
+  </script>
+</head>
+
+<body>
+  <div id="scroll-progress"></div>
+  <header>
+    <nav id="navbar" aria-label="Main Navigation">
+      <h1 class="logo">Deepesh Chaudhary</h1>
+
+      <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+
+      <ul id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button id="darkModeToggle" aria-label="Toggle Dark Mode" title="Toggle Dark/Light Mode">🌙</button>
+
+        <div id="theme-selector" role="group" aria-label="Theme Color Selector">
+          <button data-color="#0077b6" class="theme-btn active" title="Blue" aria-label="Blue Theme"></button>
+          <button data-color="#00b4d8" class="theme-btn" title="Cyan" aria-label="Cyan Theme"></button>
+          <button data-color="#6a0dad" class="theme-btn" title="Purple" aria-label="Purple Theme"></button>
+          <button data-color="#2a9d8f" class="theme-btn" title="Green" aria-label="Green Theme"></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="hero" class="fade-in">
+      <div class="hero-content">
+        <img src="profile.jpg" alt="Deepesh Chaudhary" class="hero-img" loading="lazy" width="180" height="180">
+
+        <h2 class="fade-text">
+          Hi, I'm <span id="typing-text" aria-live="polite"></span>
+        </h2>
+
+        <p class="hero-subtitle">
+          Building modern web experiences & exploring IoT solutions.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn">Hire Me</a>
+          <a href="Deepesh_CV.pdf" class="btn" download>Download CV</a>
+        </div>
+
+        <div class="hero-social-links">
+          <a href="https://github.com/deepeshc2056" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/deepeshchaudhary12" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.instagram.com/deepeshc12" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/deepeshc12" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        ↓ Scroll Down
+      </div>
+    </section>
+
+    <section id="about" class="fade-in">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <img src="profile.jpg" alt="Deepesh Chaudhary" class="profile-img" loading="lazy" width="300" height="300">
+          <div class="about-text">
+            <p>Hello! I'm Deepesh, an IT enthusiast from Nepal. I love creating projects that solve real problems and
+              learning every day.</p>
+            <p><strong>Experience:</strong> 2+ years in web development and IoT experimentation.</p>
+            <p><strong>Education:</strong> Bachelor in Information Technology.</p>
+            <p><strong>Fun Fact:</strong> I build small robots and smart home devices in my free time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="iot">IoT</button>
+          <button class="filter-btn" data-filter="react">React</button>
+        </div>
+
+        <div class="project-grid">
+          <div class="project-card" data-category="web">
+            <h3>Todo List App</h3>
+            <p>Interactive app with animations and task management.</p>
+            <span class="project-tag">Web</span>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+
+          <div class="project-card" data-category="mobile">
+            <h3>Notes App</h3>
+            <p>Beginner-friendly CRUD project with local storage.</p>
+            <span class="project-tag">Mobile</span>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+
+          <div class="project-card" data-category="react">
+            <h3>Portfolio Website</h3>
+            <p>This very site showcasing my skills!</p>
+            <span class="project-tag">React</span>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+
+          <div class="project-card" data-category="iot">
+            <h3>Smart Irrigation System</h3>
+            <p>IoT project with sensors and automated alerts.</p>
+            <span class="project-tag">IoT</span>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+
+          <div class="project-card" data-category="web">
+            <h3>E-commerce Store</h3>
+            <p>Responsive store with product listing and cart.</p>
+            <span class="project-tag">Web</span>
+            <a href="#" class="project-link">View Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-wrapper">
+          <div class="skill-bar">
+            <span>HTML</span>
+            <div class="bar">
+              <div class="progress html" data-percent="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span>CSS</span>
+            <div class="bar">
+              <div class="progress css" data-percent="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span>JavaScript</span>
+            <div class="bar">
+              <div class="progress js" data-percent="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span>React</span>
+            <div class="bar">
+              <div class="progress react" data-percent="75"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span>Node.js</span>
+            <div class="bar">
+              <div class="progress node" data-percent="70"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span>MongoDB</span>
+            <div class="bar">
+              <div class="progress mongo" data-percent="65"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span>IoT</span>
+            <div class="bar">
+              <div class="progress iot" data-percent="80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="fade-in">
+      <div class="container">
+        <h2>Experience & Education</h2>
+        <div class="experience-wrapper">
+          <article class="experience-item">
+            <h3>Web Developer Intern</h3>
+            <p>Shipalaya Tech, 2023 - Present</p>
+            <p>Worked on React apps, backend APIs, and UI/UX improvements.</p>
+          </article>
+          <article class="experience-item">
+            <h3>Bachelor in Information Technology</h3>
+            <p>Purbanchal University, 2024 - 2027</p>
+            <p>Focused on programming, web development, and IoT projects.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name" class="visually-hidden">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email" class="visually-hidden">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message" class="visually-hidden">Message</label>
+            <textarea id="message" rows="5" name="message" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p class="contact-info">📧 <a href="mailto:chaudharydeepesh80@gmail.com">chaudharydeepesh80@gmail.com</a> | 📞
+          <a href="tel:+9779816741964">+977-9816741964</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="testimonials" class="fade-in">
+      <div class="container">
+        <h2>Testimonials</h2>
+        <div class="testimonials-wrapper">
+          <blockquote class="testimonial-card">
+            <p>"Deepesh is a talented developer, delivering high-quality web solutions!"</p>
+            <cite>- Aakash Lamichhane, Mentor</cite>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>"Impressive work on IoT and React projects!"</p>
+            <cite>- David Dhungel, Colleague</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        &copy; 2026 Deepesh Chaudhary.
+        All Rights Reserved.
+        Developed by ISTA TECH.
+        <a href="#hero">Back to Top</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
