@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Smart Irrigation | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Learn how smart irrigation systems use sensors, automation, and IoT technology to provide the right amount of water for crops, improve water efficiency, and support sustainable farming.">
+    <meta name="keywords"
+        content="Smart Irrigation, IoT Agriculture, Automatic Irrigation, Precision Farming, Soil Moisture Sensor, Water Saving, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#16a34a',
+                        secondary: '#15803d',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-poppins bg-slate-50 text-slate-800 antialiased selection:bg-green-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-500">
+        <div class="loader text-green-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-2xl font-bold text-emerald-700 hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-8 font-medium text-slate-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <!-- Search -->
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <!-- Mobile Menu -->
+                <button
+                    class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Smart Irrigation Hero -->
+        <section class="relative py-16 lg:py-24 bg-gradient-to-b from-green-50/50 to-transparent overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl text-center">
+                <div class="space-y-6">
+
+                    <!-- Blog Badge -->
+                    <div
+                        class="inline-flex items-center px-4 py-1.5 rounded-full bg-green-100 text-green-700 text-sm font-semibold tracking-wide animate-pulse">
+                        💧 Smart Farming Technology
+                    </div>
+
+                    <!-- Blog Title -->
+                    <h1
+                        class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                        Smart Irrigation: Saving Water with Modern Farming Technology
+                    </h1>
+
+                    <!-- Blog Description -->
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto">
+                        Discover how smart irrigation systems use sensors, automation,
+                        weather data, and Internet of Things (IoT) technology to deliver
+                        the right amount of water at the right time. Learn how this
+                        innovative farming technique conserves water, improves crop
+                        productivity, and supports sustainable agriculture.
+                    </p>
+
+                    <!-- Blog Meta -->
+                    <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-500 pt-2">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-calendar text-green-600"></i>July 2026
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-green-600"></i>9 min read
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-microchip text-green-600"></i>Smart Farming
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Blog Content -->
+        <section class="py-12 lg:py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+                    <!-- Blog Article -->
+                    <article
+                        class="lg:col-span-2 space-y-8 bg-white p-6 sm:p-10 rounded-2xl shadow-sm border border-slate-100">
+
+                        <!-- Featured Image -->
+                        <img src="../assets/images/blogs/smart-irrigation.jpg" alt="Smart Irrigation System"
+                            class="w-full h-auto rounded-xl object-hidden shadow-md mb-8 transition-transform duration-300 hover:scale-[1.01]">
+
+                        <!-- Introduction -->
+                        <div class="space-y-4 text-slate-600 leading-relaxed text-base sm:text-lg">
+                            <h2
+                                class="text-2xl font-bold text-slate-900 tracking-tight border-l-4 border-green-600 pl-3">
+                                Introduction</h2>
+                            <p>
+                                Water is one of the most valuable resources in agriculture,
+                                yet a significant amount is wasted through traditional
+                                irrigation methods. Smart irrigation is a modern farming
+                                technology that uses sensors, weather information, and
+                                automated control systems to provide crops with the right
+                                amount of water at the right time.
+                            </p>
+                            <p>
+                                By preventing overwatering and underwatering, smart
+                                irrigation improves crop health, conserves water,
+                                reduces farming costs, and supports sustainable
+                                agriculture. It is becoming an essential technology
+                                for modern farmers around the world.
+                            </p>
+                        </div>
+
+                        <!-- What is Smart Irrigation -->
+                        <div class="space-y-4 text-slate-600 leading-relaxed text-base sm:text-lg pt-4">
+                            <h2
+                                class="text-2xl font-bold text-slate-900 tracking-tight border-l-4 border-green-600 pl-3">
+                                What is Smart Irrigation?</h2>
+                            <p>
+                                Smart irrigation is an automated irrigation system that
+                                monitors soil moisture, weather conditions, temperature,
+                                humidity, and crop water requirements before supplying
+                                water. Instead of watering crops on a fixed schedule,
+                                the system irrigates only when necessary, ensuring
+                                maximum efficiency.
+                            </p>
+                            <p>
+                                These systems often combine IoT devices, soil moisture
+                                sensors, weather forecasting, controllers, pumps,
+                                valves, and mobile applications. Farmers can monitor
+                                and control irrigation remotely, helping save water,
+                                increase productivity, and improve crop quality.
+                            </p>
+                        </div>
+
+                        <!-- Information Card -->
+                        <div class="bg-green-50/60 border border-green-100 rounded-2xl p-6 sm:p-8 space-y-4 my-6">
+                            <h3 class="text-xl font-bold text-green-900 flex items-center gap-2">
+                                💧 Why Smart Irrigation Matters
+                            </h3>
+                            <ul class="space-y-3 text-slate-700">
+                                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i>
+                                    Uses water efficiently and reduces wastage.</li>
+                                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i>
+                                    Provides crops with the correct amount of water.</li>
+                                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i>
+                                    Improves crop growth and productivity.</li>
+                                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i>
+                                    Reduces labour and irrigation costs.</li>
+                                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i>
+                                    Supports sustainable and climate-smart farming.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Blog Sidebar -->
+                    <aside class="space-y-8">
+
+                        <!-- Quick Facts -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-4">
+                            <h3 class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">Quick Facts</h3>
+                            <ul class="space-y-4 text-slate-600 font-medium">
+                                <li class="flex items-center gap-3 text-slate-700">
+                                    <span
+                                        class="w-8 h-8 rounded-lg bg-green-50 text-green-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-microchip"></i></span>
+                                    Category: Smart Farming
+                                </li>
+                                <li class="flex items-center gap-3 text-slate-700">
+                                    <span
+                                        class="w-8 h-8 rounded-lg bg-green-50 text-green-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-droplet"></i></span>
+                                    Saves up to 50% Water
+                                </li>
+                                <li class="flex items-center gap-3 text-slate-700">
+                                    <span
+                                        class="w-8 h-8 rounded-lg bg-green-50 text-green-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-mobile-screen-button"></i></span>
+                                    Remote Monitoring
+                                </li>
+                                <li class="flex items-center gap-3 text-slate-700">
+                                    <span
+                                        class="w-8 h-8 rounded-lg bg-green-50 text-green-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-seedling"></i></span>
+                                    Improves Crop Growth
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Tags -->
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-4">
+                            <h3 class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">Tags</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="#"
+                                    class="px-3 py-1.5 bg-slate-100 hover:bg-green-600 hover:text-white rounded-lg text-sm font-medium text-slate-600 transition-all">Smart
+                                    Irrigation</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 bg-slate-100 hover:bg-green-600 hover:text-white rounded-lg text-sm font-medium text-slate-600 transition-all">IoT</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 bg-slate-100 hover:bg-green-600 hover:text-white rounded-lg text-sm font-medium text-slate-600 transition-all">Automation</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 bg-slate-100 hover:bg-green-600 hover:text-white rounded-lg text-sm font-medium text-slate-600 transition-all">Water
+                                    Saving</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 bg-slate-100 hover:bg-green-600 hover:text-white rounded-lg text-sm font-medium text-slate-600 transition-all">Precision
+                                    Farming</a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits of Smart Irrigation -->
+        <section class="py-16 bg-white border-t border-slate-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                    <span
+                        class="px-4 py-1.5 rounded-full bg-green-100 text-green-700 text-sm font-semibold tracking-wide">💧
+                        Benefits</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Benefits of Smart Irrigation</h2>
+                    <p class="text-slate-600 text-base sm:text-lg">
+                        Smart irrigation offers numerous agricultural, environmental,
+                        and economic advantages. By delivering water efficiently,
+                        farmers can improve crop production while conserving valuable
+                        natural resources.
+                    </p>
+                </div>
+
+                <!-- Benefit Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Water Conservation</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Smart irrigation supplies water only when crops need it,
+                            significantly reducing water wastage and conserving
+                            freshwater resources.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Healthier Crop Growth</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Providing the right amount of water helps crops develop
+                            stronger roots, healthier leaves, and higher yields.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-money-bill-wave"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Lower Farming Costs</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Reduced water consumption, lower electricity usage,
+                            and decreased labour requirements help minimize
+                            farming expenses.
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div
+                        class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Remote Monitoring</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Farmers can monitor and control irrigation systems
+                            using smartphones or computers from anywhere.
+                        </p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div
+                        class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-cloud-sun-rain"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Weather-Based Irrigation</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            The system uses weather forecasts and sensor data
+                            to avoid unnecessary watering before rainfall.
+                        </p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div
+                        class="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-earth-asia"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Sustainable Agriculture</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Smart irrigation protects natural resources,
+                            improves soil health, and supports environmentally
+                            friendly farming practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Components of a Smart Irrigation System -->
+        <section class="py-16 md:py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                    <span
+                        class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-emerald-700 uppercase bg-emerald-100 rounded-full">⚙️
+                        Components</span>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 mb-4">Components of a
+                        Smart Irrigation System</h2>
+                    <p class="text-base md:text-lg text-slate-600">
+                        A smart irrigation system combines sensors, controllers,
+                        communication technologies, and irrigation equipment to
+                        deliver the right amount of water at the right time.
+                        Each component plays an important role in improving
+                        irrigation efficiency and crop productivity.
+                    </p>
+                </div>
+
+                <!-- Components Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Component 1 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                        <i class="fa-solid fa-water text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Soil Moisture Sensor</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Measures the amount of moisture present in the soil
+                            and determines when irrigation is required to prevent
+                            overwatering or underwatering.
+                        </p>
+                    </div>
+
+                    <!-- Component 2 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                        <i class="fa-solid fa-microchip text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Controller Unit</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Acts as the brain of the system by processing sensor
+                            data and automatically controlling irrigation schedules
+                            and water flow.
+                        </p>
+                    </div>
+
+                    <!-- Component 3 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                        <i class="fa-solid fa-faucet-drip text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Solenoid Valve</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Opens and closes automatically based on controller
+                            commands to regulate water flow to different fields
+                            or irrigation zones.
+                        </p>
+                    </div>
+
+                    <!-- Component 4 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                        <i class="fa-solid fa-cloud-sun-rain text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Weather Sensor</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Collects information such as rainfall, temperature,
+                            humidity, and sunlight to optimize irrigation according
+                            to weather conditions.
+                        </p>
+                    </div>
+
+                    <!-- Component 5 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                        <i class="fa-solid fa-mobile-screen-button text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Mobile App & IoT</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Enables farmers to monitor system performance,
+                            receive alerts, and control irrigation remotely
+                            using smartphones or computers.
+                        </p>
+                    </div>
+
+                    <!-- Component 6 -->
+                    <div
+                        class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                        <i class="fa-solid fa-pump-soap text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Water Pump & Drip System</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Delivers water efficiently through drip lines or
+                            sprinklers, ensuring crops receive the required
+                            amount of water with minimal wastage.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How Smart Irrigation Works -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                    <span
+                        class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-emerald-700 uppercase bg-emerald-100 rounded-full">🚿
+                        Working Process</span>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 mb-4">How Smart
+                        Irrigation Works</h2>
+                    <p class="text-base md:text-lg text-slate-600">
+                        Smart irrigation systems use sensors, automation, and real-time
+                        environmental data to supply crops with the right amount of
+                        water. Follow these six simple steps to understand how the
+                        entire system operates.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Step 1 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Step 1: Monitor Soil Moisture</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Soil moisture sensors continuously measure the amount of
+                            water available in the soil. The system detects whether
+                            crops require irrigation based on the moisture level.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Step 2: Collect Weather Information
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Weather sensors or online weather services provide data
+                            such as rainfall, temperature, humidity, and sunlight.
+                            This helps the system avoid unnecessary irrigation.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Step 3: Process Data in the Controller
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            The controller receives information from sensors and
+                            weather data, analyzes the crop's water requirements,
+                            and decides whether irrigation is needed.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Step 4: Activate the Irrigation System
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            If irrigation is required, the controller automatically
+                            switches on the pump and opens the solenoid valves to
+                            deliver water through drip or sprinkler systems.
+                        </p>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Step 5: Supply the Right Amount of
+                            Water</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Water is supplied precisely according to crop needs,
+                            reducing wastage while ensuring plants receive sufficient
+                            moisture for healthy growth.
+                        </p>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Step 6: Monitor and Control Remotely
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Farmers can monitor system performance, receive alerts,
+                            and adjust irrigation schedules remotely using a mobile
+                            application or computer connected through IoT technology.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advantages & Limitations -->
+        <section class="py-16 md:py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                    <span
+                        class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-emerald-700 uppercase bg-emerald-100 rounded-full">⚖️
+                        Pros & Cons</span>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 mb-4">Advantages &
+                        Limitations of Smart Irrigation</h2>
+                    <p class="text-base md:text-lg text-slate-600">
+                        Smart irrigation offers significant benefits in modern
+                        agriculture, but like any technology, it also has some
+                        limitations. Understanding both helps farmers make informed
+                        decisions before adopting the system.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+                    <!-- Advantages -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-6 flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>Advantages
+                        </h3>
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span>
+                                Conserves water by irrigating only when needed.</li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span>
+                                Improves crop growth and increases yield.</li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span>
+                                Reduces labour and irrigation costs.</li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span>
+                                Supports remote monitoring through mobile apps.</li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span>
+                                Prevents overwatering and underwatering.</li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span>
+                                Uses weather data for efficient irrigation planning.</li>
+                            <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">•</span>
+                                Promotes sustainable and environmentally friendly farming.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Limitations -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-900 mb-6 flex items-center gap-3">
+                            <i class="fa-solid fa-circle-exclamation text-amber-500"></i>Limitations
+                        </h3>
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span>
+                                Higher initial installation cost than traditional irrigation.</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span>
+                                Requires electricity or a reliable power source.</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span>
+                                Depends on internet connectivity for remote access.</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span>
+                                Sensors and devices require regular maintenance.</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span>
+                                Farmers may need technical knowledge for operation.</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span>
+                                Equipment failures can temporarily interrupt irrigation.</li>
+                            <li class="flex items-start gap-2"><span class="text-amber-500 font-bold">•</span> Not
+                                always affordable for small-scale farmers.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Common Mistakes in Smart Irrigation -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                    <span
+                        class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-emerald-700 uppercase bg-emerald-100 rounded-full">⚠️
+                        Common Mistakes</span>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 mb-4">Common Mistakes in
+                        Smart Irrigation</h2>
+                    <p class="text-base md:text-lg text-slate-600">
+                        Although smart irrigation improves farming efficiency, improper
+                        installation, maintenance, or operation can reduce its
+                        effectiveness. Avoid these common mistakes to maximize water
+                        savings and crop productivity.
+                    </p>
+                </div>
+
+                <!-- Mistake Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Mistake 1 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <i class="fa-solid fa-droplet-slash text-3xl text-rose-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Ignoring Sensor Calibration</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Soil moisture sensors should be calibrated regularly.
+                            Incorrect readings may result in overwatering or
+                            underwatering crops.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 2 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <i class="fa-solid fa-cloud-rain text-3xl text-rose-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Ignoring Weather Forecasts</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Watering crops before rainfall wastes water and may
+                            oversaturate the soil, affecting plant health.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 3 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <i class="fa-solid fa-screwdriver-wrench text-3xl text-rose-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Poor System Maintenance</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Failing to clean filters, inspect pipes, and maintain
+                            valves can reduce irrigation efficiency and damage
+                            equipment.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 4 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <i class="fa-solid fa-faucet-drip text-3xl text-rose-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Ignoring Water Leaks</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Undetected leaks in pipes or drip lines waste water,
+                            increase costs, and reduce irrigation performance.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 5 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <i class="fa-solid fa-mobile-screen-button text-3xl text-rose-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Not Monitoring the System</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Smart irrigation requires regular monitoring through
+                            dashboards or mobile apps to detect faults and ensure
+                            efficient operation.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 6 -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                        <i class="fa-solid fa-seedling text-3xl text-rose-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Using One Schedule for All Crops</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Different crops have different water requirements.
+                            Applying the same irrigation schedule to every crop
+                            reduces efficiency and may affect yields.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tips for Efficient Smart Irrigation -->
+        <section class="py-16 md:py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                    <span
+                        class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-emerald-700 uppercase bg-emerald-100 rounded-full">💡
+                        Best Practices</span>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 mb-4">Tips for Efficient
+                        Smart Irrigation</h2>
+                    <p class="text-base md:text-lg text-slate-600">
+                        Following these best practices helps farmers maximize water
+                        efficiency, improve crop health, and ensure that smart
+                        irrigation systems operate reliably throughout the growing
+                        season.
+                    </p>
+                </div>
+
+                <!-- Tips Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Tip 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-droplet text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Monitor Soil Moisture Regularly</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Check soil moisture readings frequently to ensure crops
+                            receive the right amount of water without overwatering.
+                        </p>
+                    </div>
+
+                    <!-- Tip 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-cloud-sun-rain text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Use Weather Forecasts</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Integrate weather data with the irrigation system to
+                            reduce unnecessary watering before expected rainfall.
+                        </p>
+                    </div>
+
+                    <!-- Tip 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-screwdriver-wrench text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Maintain Equipment</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Clean filters, inspect valves, pipes, and sensors
+                            regularly to keep the irrigation system operating
+                            efficiently.
+                        </p>
+                    </div>
+
+                    <!-- Tip 4 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-mobile-screen-button text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Monitor Through Mobile Apps</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Use the connected mobile application to monitor system
+                            performance, receive alerts, and make adjustments from
+                            anywhere.
+                        </p>
+                    </div>
+
+                    <!-- Tip 5 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-seedling text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Adjust Watering by Crop Type</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Different crops require different amounts of water.
+                            Configure irrigation schedules according to crop needs
+                            and growth stages.
+                        </p>
+                    </div>
+
+                    <!-- Tip 6 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-chart-line text-3xl text-emerald-600 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-slate-900 mb-2">Review System Performance</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Analyze irrigation reports and sensor data regularly to
+                            identify improvements that increase efficiency and save
+                            water.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Blogs -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                    <span
+                        class="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-emerald-700 uppercase bg-emerald-100 rounded-full">📚
+                        Continue Reading</span>
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-slate-900 mb-4">Related Blogs</h2>
+                    <p class="text-base md:text-lg text-slate-600">
+                        Explore more smart farming and sustainable agriculture guides
+                        to improve water management, crop productivity, and modern
+                        farming techniques.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Blog 1 -->
+                    <article
+                        class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+                        <img src="../assets/images/blogs/rainwater-harvesting.jpg" alt="Rainwater Harvesting"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="text-xs font-semibold text-emerald-700 uppercase tracking-wider mb-2">Water
+                                Management</span>
+                            <h3 class="text-xl font-semibold text-slate-900 mb-2">Rainwater Harvesting</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                                Learn how rainwater harvesting helps farmers conserve
+                                water, recharge groundwater, and improve irrigation
+                                efficiency.
+                            </p>
+                            <a href="rainwater-harvesting.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors">Read
+                                More
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog 2 -->
+                    <article
+                        class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+                        <img src="../assets/images/blogs/soil-health.jpg" alt="Soil Health"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="text-xs font-semibold text-emerald-700 uppercase tracking-wider mb-2">Soil
+                                Management</span>
+                            <h3 class="text-xl font-semibold text-slate-900 mb-2">Soil Health</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                                Discover how healthy soil improves water retention,
+                                supports beneficial organisms, and increases crop
+                                productivity.
+                            </p>
+                            <a href="soil-health.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors">Read
+                                More
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog 3 -->
+                    <article
+                        class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition-shadow flex flex-col">
+                        <img src="../assets/images/blogs/organic-fertilizer.jpg" alt="Organic Fertilizer"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="text-xs font-semibold text-emerald-700 uppercase tracking-wider mb-2">Organic
+                                Farming</span>
+                            <h3 class="text-xl font-semibold text-slate-900 mb-2">Organic Fertilizer</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                                Understand different organic fertilizers and learn how
+                                they naturally improve soil fertility and plant growth.
+                            </p>
+                            <a href="organic-fertilizer.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors">Read
+                                More
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="newsletter"></div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+
+                <!-- About -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-2 text-white font-bold text-xl mb-4">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides,
+                        sustainable practices, and modern agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-white font-semibold text-base mb-4">Quick Links</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div>
+                    <h3 class="text-white font-semibold text-base mb-4">Resources</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a>
+                        </li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a>
+                        </li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a>
+                        </li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="text-white font-semibold text-base mb-4">Contact</h3>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-center gap-2"><i
+                                class="fa-solid fa-envelope text-emerald-500"></i>info@kisansathi.com</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-emerald-500"></i>+977
+                            9809129722</li>
+                        <li class="flex items-center gap-2"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div>
+                    <h3 class="text-white font-semibold text-base mb-4">Follow Us</h3>
+                    <div class="flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-emerald-600 hover:text-white transition-colors">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="pt-8 border-t border-slate-800 text-center text-sm text-slate-400">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com"
+                        class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-12 h-12 bg-emerald-600 text-white rounded-full shadow-lg flex items-center justify-center hover:bg-emerald-700 transition-colors">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+    </main>
+
+    <!-- Footer Simulation / Closing Tag Match -->
+</body>
+
+</html>

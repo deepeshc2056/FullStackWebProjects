@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Vermicomposting | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Learn vermicomposting with KisanSathi. Discover how earthworms transform organic waste into nutrient-rich compost for healthier soil and sustainable organic farming.">
+    <meta name="keywords"
+        content="Vermicomposting, Organic Farming, Earthworms, Compost, Soil Health, Sustainable Agriculture, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-poppins bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Header -->
+    <header
+        class="header sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-emerald-700 font-bold text-2xl tracking-tight">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navbar hidden lg:block">
+                <ul class="nav-links flex items-center gap-8 font-medium text-gray-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html"
+                            class="active text-emerald-600 font-semibold relative after:absolute after:bottom-[-4px] after:left-0 after:w-full after:h-0.5 after:bg-emerald-600">Blog</a>
+                    </li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions flex items-center gap-3">
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button
+                    class="icon-btn menu-btn lg:hidden w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Blog Hero -->
+        <section class="py-16 lg:py-24 bg-gradient-to-b from-brand-50/50 to-transparent">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="space-y-6 animate-[fadeIn_1s_ease-in-out]">
+
+                    <!-- Blog Badge -->
+                    <span
+                        class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-semibold bg-brand-100 text-brand-700">
+                        🪱 Organic Composting Guide
+                    </span>
+
+                    <!-- Blog Title -->
+                    <h1
+                        class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                        Vermicomposting: Turning Organic Waste into Black Gold
+                    </h1>
+
+                    <!-- Blog Description -->
+                    <p class="text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto">
+                        Discover how earthworms naturally convert kitchen scraps and
+                        biodegradable waste into nutrient-rich vermicompost. Learn the
+                        benefits, materials, and simple steps to produce high-quality
+                        organic fertilizer for healthier soil and sustainable farming.
+                    </p>
+
+                    <!-- Blog Meta -->
+                    <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-500 pt-2">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-calendar text-brand-600"></i>July 2026
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-brand-600"></i>8 min read
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-layer-group text-brand-600"></i>Organic Farming
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Blog Content -->
+        <section class="py-12 lg:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+
+                    <!-- Blog Article -->
+                    <article
+                        class="lg:col-span-2 space-y-8 bg-white p-6 sm:p-10 rounded-3xl shadow-sm border border-slate-100">
+
+                        <!-- Featured Image -->
+                        <div class="overflow-hidden rounded-2xl mb-8">
+                            <img src="../assets/blogs/vermicomposting.jpg" alt="Vermicomposting using earthworms"
+                                class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500">
+                        </div>
+
+                        <!-- Introduction -->
+                        <div class="space-y-4">
+                            <h2 class="text-2xl font-bold text-slate-900 pt-4 border-t border-slate-100">Introduction
+                            </h2>
+                            <p class="text-slate-600 leading-relaxed">
+                                Vermicomposting is the process of converting biodegradable
+                                organic waste into nutrient-rich compost using earthworms.
+                                As earthworms consume organic materials, they produce
+                                vermicast, a natural fertilizer packed with essential
+                                nutrients, beneficial microorganisms, and organic matter.
+                            </p>
+                            <p class="text-slate-600 leading-relaxed">
+                                This eco-friendly technique helps reduce household and farm
+                                waste while improving soil fertility, increasing crop
+                                productivity, and supporting sustainable organic farming.
+                                Vermicomposting is simple, affordable, and suitable for
+                                households, schools, gardens, and commercial farms.
+                            </p>
+                        </div>
+
+                        <!-- What is Vermicomposting -->
+                        <div class="space-y-4">
+                            <h2 class="text-2xl font-bold text-slate-900 pt-4">
+                                What is Vermicomposting?
+                            </h2>
+                            <p class="text-slate-600 leading-relaxed">
+                                Vermicomposting is a biological decomposition process in
+                                which specific species of earthworms feed on organic waste
+                                such as vegetable peels, fruit scraps, dry leaves, crop
+                                residues, and animal manure. Their digestive system converts
+                                these materials into fine, dark-colored compost that
+                                significantly improves soil structure and plant growth.
+                            </p>
+                        </div>
+
+                        <!-- Why Vermicomposting Matters -->
+                        <div class="bg-brand-50/50 border border-brand-100 rounded-2xl p-6 sm:p-8 space-y-4">
+                            <h3 class="text-xl font-bold text-brand-900">🌱 Why Vermicomposting Matters</h3>
+                            <ul class="space-y-2.5 text-slate-700">
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-600 mt-1"></i>
+                                    Produces high-quality organic fertilizer.</li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-600 mt-1"></i>
+                                    Improves soil fertility and structure.</li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-600 mt-1"></i>
+                                    Enhances beneficial microbial activity.</li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-600 mt-1"></i>
+                                    Reduces biodegradable waste sent to landfills.</li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-600 mt-1"></i>
+                                    Supports sustainable and chemical-free farming.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Suitable Earthworms -->
+                        <div class="space-y-4">
+                            <h2 class="text-2xl font-bold text-slate-900 pt-4">Earthworms Commonly Used</h2>
+                            <p class="text-slate-600 leading-relaxed">
+                                Not all earthworms are suitable for composting. Surface-
+                                dwelling species are the most effective because they consume
+                                organic matter rapidly and reproduce quickly.
+                            </p>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600 pl-4">
+                                <li><strong class="text-slate-900">Eisenia fetida</strong> (Red Wiggler)</li>
+                                <li><strong class="text-slate-900">Eudrilus eugeniae</strong> (African Nightcrawler)
+                                </li>
+                                <li><strong class="text-slate-900">Perionyx excavatus</strong> (Indian Blue Worm)</li>
+                            </ul>
+                        </div>
+
+                        <!-- Conclusion -->
+                        <div class="space-y-4">
+                            <h2 class="text-2xl font-bold text-slate-900 pt-4">Conclusion</h2>
+                            <p class="text-slate-600 leading-relaxed">
+                                Vermicomposting is an efficient and environmentally friendly
+                                method of recycling organic waste into valuable compost.
+                                Whether practiced at home or on a farm, it improves soil
+                                health, reduces waste, and contributes to sustainable
+                                agriculture for future generations.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Blog Sidebar -->
+                    <aside class="space-y-6 lg:sticky lg:top-28">
+
+                        <!-- Quick Facts -->
+                        <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 space-y-4">
+                            <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3">Quick Facts</h3>
+                            <ul class="space-y-3 text-sm text-slate-600">
+                                <li class="flex items-center gap-3"><span
+                                        class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-check"></i></span> Difficulty: Easy</li>
+                                <li class="flex items-center gap-3"><span
+                                        class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-clock"></i></span> Compost Time: 45–60 Days</li>
+                                <li class="flex items-center gap-3"><span
+                                        class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-leaf"></i></span> Farming Type: Organic</li>
+                                <li class="flex items-center gap-3"><span
+                                        class="w-8 h-8 rounded-lg bg-brand-50 text-brand-600 flex items-center justify-center"><i
+                                            class="fa-solid fa-recycle"></i></span> Waste Recycling Method</li>
+                            </ul>
+                        </div>
+
+                        <!-- Tags -->
+                        <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-100 space-y-4">
+                            <h3 class="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3">Tags</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="#"
+                                    class="px-3 py-1.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">Vermicompost</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">Earthworms</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">Organic
+                                    Farming</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">Compost</a>
+                                <a href="#"
+                                    class="px-3 py-1.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-brand-50 hover:text-brand-600 transition-colors">Soil
+                                    Health</a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits of Vermicomposting -->
+        <section class="py-16 bg-white border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                    <span
+                        class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-100 text-brand-700">🌱
+                        Benefits</span>
+                    <h2 class="text-3xl font-bold text-slate-900">Benefits of Vermicomposting</h2>
+                    <p class="text-slate-600">
+                        Vermicomposting provides numerous environmental, agricultural,
+                        and economic benefits. It transforms biodegradable waste into
+                        nutrient-rich compost while improving soil quality and promoting
+                        sustainable organic farming.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Benefit 1 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Improves Soil Fertility</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Vermicompost enriches the soil with essential nutrients,
+                            beneficial microbes, and organic matter that enhance plant
+                            growth naturally.
+                        </p>
+                    </div>
+                    <!-- Benefit 2 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Supports Healthy Plants</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Plants grown with vermicompost develop stronger roots,
+                            healthier leaves, and improved resistance to diseases and
+                            environmental stress.
+                        </p>
+                    </div>
+                    <!-- Benefit 3 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Reduces Organic Waste</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Kitchen scraps, garden waste, and agricultural residues are
+                            recycled into valuable compost instead of ending up in
+                            landfills.
+                        </p>
+                    </div>
+                    <!-- Benefit 4 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Improves Water Retention</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Vermicompost increases the soil's ability to retain
+                            moisture, reducing irrigation requirements during dry
+                            seasons.
+                        </p>
+                    </div>
+                    <!-- Benefit 5 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-bug"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Encourages Beneficial Microorganisms</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            It promotes microbial activity that improves nutrient
+                            availability and supports long-term soil health.
+                        </p>
+                    </div>
+                    <!-- Benefit 6 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-earth-asia"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Eco-Friendly Farming</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Vermicomposting reduces chemical fertilizer dependence,
+                            lowers pollution, and contributes to environmentally
+                            sustainable agriculture.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Materials Required -->
+        <section class="py-16 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                    <span
+                        class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-100 text-brand-700">🧺
+                        Essentials</span>
+                    <h2 class="text-3xl font-bold text-slate-900">Materials Required</h2>
+                    <p class="text-slate-600">
+                        Vermicomposting requires only a few basic materials that are
+                        inexpensive and easy to obtain. Using the right materials
+                        ensures healthy earthworms and high-quality compost.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Material 1 -->
+                    <div
+                        class="p-8 rounded-3xl bg-white border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-worm"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Earthworms</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Composting worms such as Red Wigglers (Eisenia fetida),
+                            African Nightcrawlers, or Indian Blue Worms efficiently
+                            convert organic waste into nutrient-rich vermicompost.
+                        </p>
+                    </div>
+                    <!-- Material 2 -->
+                    <div
+                        class="p-8 rounded-3xl bg-white border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-box-open"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Compost Bin</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Use a plastic container, wooden box, cement tank, or brick
+                            pit with proper drainage and ventilation to house the
+                            earthworms.
+                        </p>
+                    </div>
+                    <!-- Material 3 -->
+                    <div
+                        class="p-8 rounded-3xl bg-white border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-tree"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Bedding Material</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Dry leaves, shredded newspaper, cardboard, coconut coir,
+                            and straw provide a comfortable habitat for earthworms.
+                        </p>
+                    </div>
+                    <!-- Material 4 -->
+                    <div
+                        class="p-8 rounded-3xl bg-white border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-apple-whole"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Organic Waste</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Vegetable peels, fruit scraps, tea leaves, crop residues,
+                            and other biodegradable waste serve as food for the worms.
+                        </p>
+                    </div>
+                    <!-- Material 5 -->
+                    <div
+                        class="p-8 rounded-3xl bg-white border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Water</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Maintain adequate moisture by lightly sprinkling water.
+                            The bedding should remain damp but never waterlogged.
+                        </p>
+                    </div>
+                    <!-- Material 6 -->
+                    <div
+                        class="p-8 rounded-3xl bg-white border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-temperature-half"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Shaded Location</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Keep the vermicompost unit in a cool, shaded, and
+                            well-ventilated place away from direct sunlight and heavy
+                            rainfall.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step-by-Step Vermicomposting Process -->
+        <section class="py-16 bg-white border-t border-slate-100">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                    <span
+                        class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-100 text-brand-700">🪱
+                        Step-by-Step Guide</span>
+                    <h2 class="text-3xl font-bold text-slate-900">Step-by-Step Vermicomposting Process</h2>
+                    <p class="text-slate-600">
+                        Follow these simple steps to prepare nutrient-rich vermicompost
+                        using earthworms. Proper care and maintenance will ensure
+                        healthy worms and high-quality organic fertilizer.
+                    </p>
+                </div>
+                <div class="space-y-6">
+                    <!-- Step 1 -->
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-100 flex gap-6 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">
+                            1</div>
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Select a Suitable Compost Bin</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Choose a wooden box, plastic container, brick pit, or
+                                cement tank with proper drainage holes and ventilation.
+                                Place it in a cool, shaded location protected from direct
+                                sunlight and heavy rainfall.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-100 flex gap-6 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">
+                            2</div>
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Prepare the Bedding</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Add moist bedding materials such as shredded newspaper,
+                                coconut coir, dry leaves, straw, or cardboard. The bedding
+                                should remain damp but not excessively wet.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-100 flex gap-6 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">
+                            3</div>
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Introduce Earthworms</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Place composting earthworms gently on top of the bedding.
+                                They will naturally move into the moist environment and
+                                begin adapting to their new habitat.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-100 flex gap-6 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">
+                            4</div>
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Add Organic Waste</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Feed the worms with vegetable peels, fruit scraps, tea
+                                leaves, crop residues, and other biodegradable materials.
+                                Avoid adding meat, dairy products, oily foods, or plastics.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-100 flex gap-6 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">
+                            5</div>
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Maintain Moisture and Aeration</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Sprinkle water whenever the bedding begins to dry.
+                                Maintain proper airflow by avoiding excessive compaction of
+                                organic waste.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 6 -->
+                    <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-100 flex gap-6 items-start">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">
+                            6</div>
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Harvest the Vermicompost</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                After approximately 45–60 days, the compost becomes dark,
+                                crumbly, and earthy in smell. Separate the worms and collect
+                                the finished vermicompost for use in gardens and farms.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Do's and Don'ts -->
+        <section class="py-16 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                    <span
+                        class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-100 text-brand-700">✅
+                        Best Practices</span>
+                    <h2 class="text-3xl font-bold text-slate-900">Do's and Don'ts</h2>
+                    <p class="text-slate-600">
+                        Following good vermicomposting practices helps maintain healthy
+                        earthworms and produces high-quality compost. Avoiding common
+                        mistakes ensures faster decomposition and better results.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Do's -->
+                    <div class="p-8 rounded-3xl bg-white border border-emerald-100 shadow-sm space-y-6">
+                        <h3 class="text-xl font-bold text-emerald-700 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i> Do's
+                        </h3>
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Use healthy composting earthworms.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Keep the bedding moist but not waterlogged.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Place the compost bin in a cool, shaded location.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Feed worms with fruit and vegetable scraps regularly.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Cut large organic waste into smaller pieces.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Provide proper drainage and ventilation.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Harvest compost only after it becomes dark and crumbly.</li>
+                        </ul>
+                    </div>
+                    <!-- Don'ts -->
+                    <div class="p-8 rounded-3xl bg-white border border-rose-100 shadow-sm space-y-6">
+                        <h3 class="text-xl font-bold text-rose-600 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-xmark"></i> Don'ts
+                        </h3>
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Do
+                                not add plastic, glass, or metal waste.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Do
+                                not feed meat, fish, dairy products, or oily foods.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Do
+                                not expose worms to direct sunlight.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Do
+                                not overwater the compost bin.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Do
+                                not use fresh chemical pesticides or fertilizers.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Do
+                                not disturb the worms frequently.</li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Do
+                                not allow the compost to become completely dry.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Common Mistakes -->
+        <section class="py-16 bg-white border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                    <span
+                        class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-700">⚠️
+                        Avoid These Mistakes</span>
+                    <h2 class="text-3xl font-bold text-slate-900">Common Mistakes in Vermicomposting</h2>
+                    <p class="text-slate-600">
+                        Beginners often make small mistakes that can slow down the
+                        composting process or harm the earthworms. Avoid these common
+                        errors to produce healthy, nutrient-rich vermicompost.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Mistake 1 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-sun"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Exposing Worms to Sunlight</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Earthworms cannot tolerate direct sunlight or excessive
+                            heat. Always keep the compost bin in a cool and shaded
+                            location.
+                        </p>
+                    </div>
+                    <!-- Mistake 2 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Overwatering</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Excess water reduces oxygen inside the compost bin and may
+                            cause foul odors or kill the worms. Keep the bedding moist,
+                            not waterlogged.
+                        </p>
+                    </div>
+                    <!-- Mistake 3 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-burger"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Adding Unsuitable Waste</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Avoid adding meat, dairy products, oily food, plastics,
+                            glass, or chemical waste, as these materials attract pests
+                            and damage the composting process.
+                        </p>
+                    </div>
+                    <!-- Mistake 4 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-box-open"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Overfeeding Earthworms</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Adding too much food at once can lead to rotting organic
+                            waste and unpleasant smells. Feed the worms gradually as
+                            previous waste decomposes.
+                        </p>
+                    </div>
+                    <!-- Mistake 5 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-temperature-high"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Poor Temperature Control</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Extremely hot or cold temperatures reduce worm activity.
+                            Maintain a moderate environment for healthy compost
+                            production.
+                        </p>
+                    </div>
+                    <!-- Mistake 6 -->
+                    <div
+                        class="p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl transition-transform group-hover:scale-110">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Disturbing the Compost Frequently</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Constantly turning or mixing the compost disrupts the
+                            earthworms. Allow them to work naturally with minimal
+                            disturbance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Blogs -->
+        <section class="py-16 bg-slate-50 border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto space-y-4 mb-16">
+                    <span
+                        class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-100 text-brand-700">📚
+                        Continue Reading</span>
+                    <h2 class="text-3xl font-bold text-slate-900">Related Blogs</h2>
+                    <p class="text-slate-600">
+                        Explore more organic farming guides to improve your knowledge
+                        about composting, soil health, and sustainable agriculture.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Organic Farming Basics -->
+                    <article
+                        class="bg-white rounded-3xl overflow-hidden border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-48">
+                            <img src="../assets/blogs/organic-farming.jpg" alt="Organic Farming Basics"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-4">
+                            <div class="space-y-3">
+                                <span class="text-xs font-semibold text-brand-600 uppercase tracking-wider">Organic
+                                    Farming</span>
+                                <h3 class="text-xl font-bold text-slate-900">Organic Farming Basics</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed">
+                                    Learn the fundamental principles of organic farming,
+                                    natural soil management, and sustainable crop production.
+                                </p>
+                            </div>
+                            <a href="organic-farming-basics.html"
+                                class="inline-flex items-center gap-2 text-sm font-semibold text-brand-600 hover:text-brand-700 transition-colors">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Compost Making -->
+                    <article
+                        class="bg-white rounded-3xl overflow-hidden border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-48">
+                            <img src="../assets/blogs/compost-making.jpg" alt="Compost Making"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-4">
+                            <div class="space-y-3">
+                                <span
+                                    class="text-xs font-semibold text-brand-600 uppercase tracking-wider">Composting</span>
+                                <h3 class="text-xl font-bold text-slate-900">Compost Making</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed">
+                                    Discover how organic waste can be converted into
+                                    nutrient-rich compost using simple and eco-friendly
+                                    composting techniques.
+                                </p>
+                            </div>
+                            <a href="compost-making.html"
+                                class="inline-flex items-center gap-2 text-sm font-semibold text-brand-600 hover:text-brand-700 transition-colors">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Soil Health -->
+                    <article
+                        class="bg-white rounded-3xl overflow-hidden border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-48">
+                            <img src="../assets/blogs/soil-health.jpg" alt="Soil Health"
+                                class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6 sm:p-8 flex-1 flex flex-col justify-between space-y-4">
+                            <div class="space-y-3">
+                                <span class="text-xs font-semibold text-brand-600 uppercase tracking-wider">Soil
+                                    Management</span>
+                                <h3 class="text-xl font-bold text-slate-900">Soil Health</h3>
+                                <p class="text-slate-600 text-sm leading-relaxed">
+                                    Understand how healthy soil supports strong plant
+                                    growth, improves water retention, and increases farm
+                                    productivity naturally.
+                                </p>
+                            </div>
+                            <a href="soil-health.html"
+                                class="inline-flex items-center gap-2 text-sm font-semibold text-brand-600 hover:text-brand-700 transition-colors">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="newsletter"></div>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern
+                        agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a>
+                        </li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a>
+                        </li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                            </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

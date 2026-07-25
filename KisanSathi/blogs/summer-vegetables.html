@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Growing Summer Vegetables | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Discover the best actual summer vegetables like bitter gourd, bottle gourd, pumpkin, and ridge gourd to grow. Learn expert seasonal care, irrigation, and pest management tips.">
+    <meta name="keywords"
+        content="Summer Vegetables, Bitter Gourd, Bottle Gourd, Pumpkin, Ridge Gourd, Warm Weather Crops, Organic Gardening, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/logos/favicon.png" type="image/png" rel="noopener">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-300">
+        <div class="text-emerald-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-2xl font-bold text-emerald-700 hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-8 font-medium text-slate-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <!-- Search Button -->
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobileMenuBtn"
+                    class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-100 px-6 py-4 shadow-lg transition-all">
+            <ul class="flex flex-col gap-4 font-medium text-slate-600">
+                <li><a href="../index.html" class="block hover:text-emerald-600 transition-colors">Home</a></li>
+                <li><a href="../about.html" class="block hover:text-emerald-600 transition-colors">About</a></li>
+                <li><a href="../blog.html" class="block text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                <li><a href="../categories.html" class="block hover:text-emerald-600 transition-colors">Categories</a></li>
+                <li><a href="../technology.html" class="block hover:text-emerald-600 transition-colors">Technology</a></li>
+                <li><a href="../resources.html" class="block hover:text-emerald-600 transition-colors">Resources</a></li>
+                <li><a href="../faq.html" class="block hover:text-emerald-600 transition-colors">FAQ</a></li>
+                <li><a href="../contact.html" class="block hover:text-emerald-600 transition-colors">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Blog Hero Section -->
+        <section class="bg-emerald-900 text-white py-16 lg:py-24 relative overflow-hidden">
+            <div
+                class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]">
+            </div>
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <span
+                    class="inline-block bg-emerald-800/80 border border-emerald-700/50 text-emerald-200 text-xs font-semibold px-3 py-1 rounded-full mb-6 animate-pulse">
+                    ☀️ Warm-Weather Agriculture Guide
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
+                    True Summer Vegetables: Growing Gourds, Pumpkins & Tropical Creepers
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 font-light">
+                    Explore the seasonal powerhouses that thrive under high temperatures. Learn how to grow bitter gourd, bottle gourd, pumpkin, and ridge gourd for peak seasonal harvests.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-emerald-200/80 font-medium">
+                    <span class="flex items-center gap-2"><i class="fa-regular fa-calendar"></i> July 2026</span>
+                    <span class="flex items-center gap-2"><i class="fa-regular fa-clock"></i> 8 Min Read</span>
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-folder-open"></i> Crop Management</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content & Sidebar Layout -->
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+                    <!-- Blog Article Column -->
+                    <article class="lg:col-span-2 bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100">
+                        <!-- Featured Image -->
+                        <img src="../assets/blogs/summer-vegetables.jpg" alt="Vibrant summer vegetables farm harvest"
+                            class="w-full h-auto rounded-xl object-cover mb-8 shadow-md transition-transform duration-500 hover:scale-[1.01]">
+
+                        <!-- Introduction -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-6">Introduction to Summer Crop Cultivation</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            While cool-season crops wither away when temperatures spike, summer opens the season for resilient gourds, vining plants, and tropical vegetables. These crops are uniquely engineered to absorb heavy sunlight, withstand high humidity, and produce an abundant bounty when managed with proper irrigation and trellising.
+                        </p>
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            In commercial farming and home gardens alike, planting seasonal summer varieties ensures food security, higher market demand, and maximum land productivity during the warmest months of the year.
+                        </p>
+
+                        <!-- Specific Summer Vegetables Section -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">Key Summer Vegetables Grown in the Season</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Unlike winter leafy greens, actual summer crops require warmth to germinate, vine, and set heavy fruit. Here are the most prominent summer vegetables grown across farms:
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                            <!-- Crop 1: Bitter Gourd -->
+                            <div class="bg-slate-50 border border-slate-100 rounded-xl p-4 transition-all hover:bg-emerald-50/40">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 overflow-hidden">
+                                        <img src="../assets/blogs/bitter-gourd.jpg" alt="Bitter Gourd" class="w-full h-full object-cover">
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-slate-900 text-sm mb-1">Bitter Gourd (करेला)</h3>
+                                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">A hardy summer vine requiring strong overhead trellises and high heat tolerance.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Crop 2: Bottle Gourd -->
+                            <div class="bg-slate-50 border border-slate-100 rounded-xl p-4 transition-all hover:bg-emerald-50/40">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 overflow-hidden">
+                                        <img src="../assets/blogs/bottle-gourd.jpg" alt="Bottle Gourd" class="w-full h-full object-cover">
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-slate-900 text-sm mb-1">Bottle Gourd (लौका / घीया)</h3>
+                                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Fast-growing climber that produces heavy watery fruits, highly valued in summer diets.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Crop 3: Ridge Gourd -->
+                            <div class="bg-slate-50 border border-slate-100 rounded-xl p-4 transition-all hover:bg-emerald-50/40">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 overflow-hidden">
+                                        <img src="../assets/blogs/ridge-gourd.jpg" alt="Ridge Gourd" class="w-full h-full object-cover">
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-slate-900 text-sm mb-1">Ridge Gourd (तोरई / घीरौला)</h3>
+                                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Thrives exceptionally under tropical sun conditions with regular morning watering cycles.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Crop 4: Pumpkin -->
+                            <div class="bg-slate-50 border border-slate-100 rounded-xl p-4 transition-all hover:bg-emerald-50/40">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5 overflow-hidden">
+                                        <img src="../assets/blogs/pumpkin.jpg" alt="Pumpkin" class="w-full h-full object-cover">
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-slate-900 text-sm mb-1">Pumpkin (कद्दू  / फर्सी)</h3>
+                                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">Sprawling ground vine that loves expansive summer fields and deep sun exposure.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Important Care Card -->
+                        <div class="bg-emerald-50/60 border border-emerald-100 rounded-2xl p-6 my-8">
+                            <h3 class="text-lg font-bold text-emerald-900 mb-4 flex items-center gap-2">
+                                💧 Critical Summer Maintenance Tips
+                            </h3>
+                            <ul class="space-y-3 text-slate-700 text-sm">
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Provide strong wire mesh or bamboo frames for climbing gourds.</li>
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Water plants deeply early in the morning to prevent daytime root heat stress.</li>
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Mulch heavily around vine bases to retain soil moisture under heavy solar heat.</li>
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Hand-pollinate early morning blossoms if insect activity is low in enclosed plots.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Sidebar -->
+                    <aside class="space-y-8">
+                        <!-- Quick Facts -->
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Quick Facts
+                            </h3>
+                            <ul class="space-y-3 text-sm text-slate-600">
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-sun text-emerald-600 w-5"></i> Season: Peak Summer</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-droplet text-emerald-600 w-5"></i> Water Requirement: High</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-seedling text-emerald-600 w-5"></i> Variety Type: Creepers & Gourds</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-shield-halved text-emerald-600 w-5"></i> Disease Care: Powdery Mildew Watch</li>
+                            </ul>
+                        </div>
+
+                        <!-- Tags Widget -->
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Tags</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Summer Crops</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Gourds & Creepers</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Seasonal Farming</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Vegetable Yield</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Irrigation</a>
+                            </div>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Management Strategies Section -->
+        <section class="py-16 bg-white border-y border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span
+                        class="inline-block bg-emerald-50 text-emerald-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">🌱
+                        Agronomic Strategy</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Maximizing Warm-Weather Crop Yields</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">Employing professional crop care strategies ensures protection against heatwaves, pests, and moisture evaporation.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-temperature-arrow-up"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Canopy Management</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Prune dense vine growth selectively to allow optimal air circulation and prevent fungal outbreaks during humid summer spells.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Drip Irrigation Control</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Deploy structured furrow or drip watering lines to keep root zones steadily hydrated without saturating delicate surface fruits.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-bug-slash"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Organic Pest Protection</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Manage fruit flies and cucumber beetles early using organic pheromone traps and regular bio-pesticide sprays.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Blogs Section -->
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span
+                        class="inline-block bg-emerald-50 text-emerald-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">📚
+                        Continue Reading</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Related Guides</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">Expand your agricultural expertise with more sustainable farming guides.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Related Blog 1 -->
+                    <article
+                        class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <img src="../assets/images/blogs/crop-rotation.jpg" alt="Crop Rotation Guide"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-emerald-600 text-xs font-semibold uppercase tracking-wider">Soil Management</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2 mb-3">Crop Rotation Masterclass</h3>
+                            <p class="text-slate-600 text-sm mb-4">Learn how alternating plant families protects soil health and disrupts pest life cycles.</p>
+                            <a href="crop-rotation.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all">
+                                Read More <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <!-- Related Blog 2 -->
+                    <article
+                        class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <img src="../assets/images/blogs/organic-fertilizer.jpg" alt="Organic Fertilizer"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-emerald-600 text-xs font-semibold uppercase tracking-wider">Organic Farming</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2 mb-3">Organic Fertilizer Guide</h3>
+                            <p class="text-slate-600 text-sm mb-4">Discover how natural nutrient sources improve soil structure and foster long-term yields.</p>
+                            <a href="organic-fertilizer.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all">
+                                Read More <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <!-- Related Blog 3 -->
+                    <article
+                        class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <img src="../assets/images/blogs/soil-health.jpg" alt="Soil Health"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-emerald-600 text-xs font-semibold uppercase tracking-wider">Soil Health</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2 mb-3">Soil Health Basics</h3>
+                            <p class="text-slate-600 text-sm mb-4">Understand the underlying biological foundations required for sustainable high-yield farming.</p>
+                            <a href="soil-health.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all">
+                                Read More <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="newsletter"></div>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a></li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a></li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                        </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank"
+                        rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer opacity-0 pointer-events-none">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript for Mobile Menu & Preloader Simulation -->
+    <script>
+        // Preloader fading logic
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                preloader.style.opacity = '0';
+                setTimeout(() => preloader.style.display = 'none', 300);
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Scroll to top visibility and behavior
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+            } else {
+                scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

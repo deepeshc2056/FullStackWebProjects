@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Compost Making | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Learn how to make compost at home with KisanSathi. Discover the composting process, materials, benefits, and best practices for producing nutrient-rich organic fertilizer.">
+    <meta name="keywords"
+        content="Compost Making, Composting, Organic Compost, Organic Farming, Compost Bin, Soil Fertility, Sustainable Agriculture, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom Tailwind Configuration & Theme Styles -->
+    <style type="text/tailwindcss">
+        :root {
+            --font-poppins: 'Poppins', sans-serif;
+            --color-primary: #16a34a;
+            --color-primary-dark: #15803d;
+            --color-accent: #facc15;
+            --color-dark: #1e293b;
+            --color-light: #f8fafc;
+        }
+
+        body {
+            font-family: var(--font-poppins);
+            background-color: var(--color-light);
+            color: var(--color-dark);
+            overflow-x: hidden;
+        }
+
+        /* Fade-in Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.appear {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-green-600 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-500">
+        <div class="loader text-green-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-2xl font-bold text-emerald-700 hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-8 font-medium text-slate-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold transition-colors">Blogs</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <!-- Search -->
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <!-- Mobile Menu -->
+                <button
+                    class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Blog Hero Section -->
+        <section class="py-16 md:py-24 bg-gradient-to-b from-green-50/60 to-transparent">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl">
+                <div class="text-center space-y-6 fade-in">
+
+                    <!-- Blog Badge -->
+                    <span
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-green-100 text-green-800 text-sm font-semibold tracking-wide shadow-sm">♻️
+                        Organic Composting
+                    </span>
+
+                    <!-- Blog Title -->
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight">
+                        Compost Making: Turn Organic Waste into Nutrient-Rich Fertilizer
+                    </h1>
+
+                    <!-- Blog Description -->
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                        Learn how composting transforms kitchen scraps, garden waste, and other
+                        biodegradable materials into nutrient-rich compost that improves soil
+                        fertility, promotes healthy plant growth, and supports sustainable
+                        organic farming.
+                    </p>
+
+                    <!-- Blog Meta -->
+                    <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-500 pt-2">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-calendar text-green-600"></i>July 2026
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-green-600"></i>10 min read
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-recycle text-green-600"></i>Organic Composting
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Image & Introduction -->
+        <section class="py-12 md:py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl space-y-12">
+
+                <!-- Featured Image -->
+                <div class="rounded-2xl overflow-hidden shadow-xl shadow-slate-200 fade-in">
+                    <img src="../assets/images/blogs/compost-making.jpg"
+                        alt="Organic compost made from kitchen waste, dry leaves, and garden materials"
+                        class="w-full h-auto object-cover max-h-[480px] hover:scale-105 transition-transform duration-700">
+                </div>
+
+                <!-- Introduction -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-6 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">
+                        Introduction to Compost Making</h2>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        Compost making is the natural process of converting organic waste such as
+                        vegetable peels, fruit scraps, dry leaves, grass clippings, and crop residues
+                        into nutrient-rich compost. This organic fertilizer improves soil fertility,
+                        supports healthy plant growth, and reduces the amount of waste sent to landfills.
+                    </p>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        Composting is one of the simplest and most environmentally friendly practices
+                        in organic farming. It recycles biodegradable materials into valuable nutrients,
+                        helping farmers and gardeners produce healthier crops while reducing dependence
+                        on chemical fertilizers.
+                    </p>
+
+                    <blockquote
+                        class="border-l-4 border-green-500 bg-green-50/50 p-6 rounded-r-xl italic text-slate-700 font-medium my-6 shadow-xs">
+                        "Compost is nature's way of turning yesterday's waste into tomorrow's harvest."
+                    </blockquote>
+                </div>
+
+                <!-- Quick Facts -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-8 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">
+                        QuickFacts</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                        <!-- Card 1 -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-recycle"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Waste Recycling</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Composting transforms biodegradable household and farm waste into
+                                valuable organic fertilizer instead of sending it to landfills.
+                            </p>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Improves Soil Health</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Compost adds essential nutrients and organic matter that improve
+                                soil structure, fertility, and water-holding capacity.
+                            </p>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Eco-Friendly Farming</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Regular compost use reduces chemical fertilizer requirements and
+                                promotes sustainable, environmentally friendly agriculture.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Importance & Benefits of Compost Making -->
+        <section class="py-12 md:py-16 bg-slate-100/50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl space-y-12">
+
+                <!-- Section Heading -->
+                <div class="text-center space-y-4 fade-in">
+                    <span
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-green-100 text-green-800 text-sm font-semibold tracking-wide shadow-sm">🌱
+                        Why Compost Matters
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Importance & Benefits of
+                        Compost Making</h2>
+                    <p class="text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                        Composting is much more than a waste management practice. It improves soil
+                        fertility, supports healthy plant growth, conserves natural resources,
+                        and contributes to environmentally sustainable agriculture. Farmers,
+                        gardeners, and households all benefit from producing compost using
+                        biodegradable waste materials.
+                    </p>
+                </div>
+
+                <!-- Benefits Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 fade-in">
+
+                    <!-- Soil Fertility -->
+                    <div
+                        class="bg-white rounded-xl p-6 border border-slate-200/60 shadow-xs hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Improves Soil Fertility</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Compost supplies essential nutrients and organic matter that improve
+                            soil structure, increase microbial activity, and promote healthier crops.
+                        </p>
+                    </div>
+
+                    <!-- Waste Reduction -->
+                    <div
+                        class="bg-white rounded-xl p-6 border border-slate-200/60 shadow-xs hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Reduces Organic Waste</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Kitchen scraps, crop residues, and garden waste are recycled into
+                            valuable fertilizer instead of ending up in landfills or being burned.
+                        </p>
+                    </div>
+
+                    <!-- Water -->
+                    <div
+                        class="bg-white rounded-xl p-6 border border-slate-200/60 shadow-xs hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Improves Water Retention</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Compost helps soil retain moisture, reducing irrigation needs
+                            and improving crop survival during dry conditions.
+                        </p>
+                    </div>
+
+                    <!-- Microorganisms -->
+                    <div
+                        class="bg-white rounded-xl p-6 border border-slate-200/60 shadow-xs hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-bacteria"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Supports Beneficial Microorganisms</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Organic compost encourages the growth of beneficial microbes
+                            that naturally improve soil health and nutrient availability.
+                        </p>
+                    </div>
+
+                    <!-- Chemical Fertilizer -->
+                    <div
+                        class="bg-white rounded-xl p-6 border border-slate-200/60 shadow-xs hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-flask-vial"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Reduces Chemical Fertilizer Use</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Regular compost application decreases dependence on synthetic
+                            fertilizers while maintaining long-term soil productivity.
+                        </p>
+                    </div>
+
+                    <!-- Environment -->
+                    <div
+                        class="bg-white rounded-xl p-6 border border-slate-200/60 shadow-xs hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-earth-asia"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-900 mb-2">Protects the Environment</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Composting lowers greenhouse gas emissions, reduces pollution,
+                            and promotes environmentally responsible farming practices.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Additional Benefits / Table Box -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-6 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">Why
+                        Farmers Should Practice Composting</h2>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        Farmers who regularly use compost experience healthier soils,
+                        stronger root development, improved crop yields, and better resistance
+                        to drought. Compost also reduces production costs by lowering the need
+                        for commercial fertilizers while supporting long-term agricultural
+                        sustainability.
+                    </p>
+
+                    <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-xs">
+                        <table class="w-full text-left border-collapse">
+                            <thead
+                                class="bg-slate-50 text-slate-700 uppercase text-xs tracking-wider border-b border-slate-200">
+                                <tr>
+                                    <th class="p-4 font-semibold">Benefit</th>
+                                    <th class="p-4 font-semibold">Impact on Farming</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200 text-sm text-slate-600">
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Higher Soil Fertility</td>
+                                    <td class="p-4">Provides nutrients naturally for healthier crops.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Better Soil Structure</td>
+                                    <td class="p-4">Improves aeration, drainage, and root growth.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Moisture Conservation</td>
+                                    <td class="p-4">Reduces water loss and irrigation frequency.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Lower Farming Costs</td>
+                                    <td class="p-4">Minimizes spending on chemical fertilizers.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Environmental Protection</td>
+                                    <td class="p-4">Reduces waste, pollution, and greenhouse gas emissions.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Sustainable Agriculture</td>
+                                    <td class="p-4">Supports long-term soil productivity and food security.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Composting Materials & Composting Process -->
+        <section class="py-12 md:py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl space-y-12">
+
+                <!-- Section Heading -->
+                <div class="text-center space-y-4 fade-in">
+                    <span
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-green-100 text-green-800 text-sm font-semibold tracking-wide shadow-sm">🧺
+                        Composting Guide
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Composting Materials &
+                        Composting Process</h2>
+                    <p class="text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                        Successful composting depends on using the right combination of organic
+                        materials and maintaining suitable moisture, air, and temperature.
+                        A balanced compost pile decomposes faster and produces dark, nutrient-rich
+                        compost that improves soil health naturally.
+                    </p>
+                </div>
+
+                <!-- Materials Used -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-8 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">Materials
+                        Used for Compost Making</h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                        <!-- Green Materials -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Green Materials</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Nitrogen-rich materials such as vegetable scraps,
+                                fruit peels, fresh grass clippings, weeds,
+                                and coffee grounds speed up decomposition.
+                            </p>
+                        </div>
+
+                        <!-- Brown Materials -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-tree"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Brown Materials</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Carbon-rich materials including dry leaves,
+                                straw, paper, cardboard, sawdust,
+                                and small twigs provide structure
+                                and balance the compost pile.
+                            </p>
+                        </div>
+
+                        <!-- Water -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-droplet"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Water</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Moisture is essential for microbial activity.
+                                The compost pile should remain damp like
+                                a squeezed sponge, not waterlogged.
+                            </p>
+                        </div>
+
+                        <!-- Air -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-wind"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Air (Oxygen)</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Oxygen supports beneficial microorganisms.
+                                Turning the compost pile regularly improves
+                                airflow and speeds up decomposition.
+                            </p>
+                        </div>
+
+                        <!-- Microorganisms -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-bacteria"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Microorganisms</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Bacteria, fungi, and other microbes naturally
+                                break down organic matter into nutrient-rich compost.
+                            </p>
+                        </div>
+
+                        <!-- Time -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Time</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Depending on materials and maintenance,
+                                compost is usually ready within
+                                two to six months.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- What Can and Cannot Be Composted -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-6 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">What Can
+                        and Cannot Be Composted?</h2>
+
+                    <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-xs">
+                        <table class="w-full text-left border-collapse">
+                            <thead
+                                class="bg-slate-50 text-slate-700 uppercase text-xs tracking-wider border-b border-slate-200">
+                                <tr>
+                                    <th class="p-4 font-semibold text-green-700">Suitable Materials</th>
+                                    <th class="p-4 font-semibold text-red-600">Avoid These Materials</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200 text-sm text-slate-600">
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Fruit and vegetable scraps</td>
+                                    <td class="p-4">Meat and fish waste</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Dry leaves and grass clippings</td>
+                                    <td class="p-4">Dairy products</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Crop residues</td>
+                                    <td class="p-4">Oily or greasy foods</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Paper and cardboard</td>
+                                    <td class="p-4">Plastic, glass, and metal</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Tea leaves and coffee grounds</td>
+                                    <td class="p-4">Chemically treated wood</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Wood ash (small amounts)</td>
+                                    <td class="p-4">Diseased plants and weeds with seeds</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Step-by-Step Process -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-6 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">
+                        Step-by-Step Composting Process</h2>
+
+                    <ol
+                        class="space-y-4 list-decimal list-inside text-slate-700 leading-relaxed marker:font-bold marker:text-green-600">
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Select a suitable compost bin,
+                            pit, or open composting area.</li>
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Place coarse materials such as
+                            twigs or dry leaves at the bottom for drainage.</li>
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Add alternating layers of green
+                            (nitrogen-rich) and brown (carbon-rich) materials.</li>
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Sprinkle water to keep the pile
+                            evenly moist but not soggy.</li>
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Turn the compost every one to two
+                            weeks to improve aeration.</li>
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Monitor moisture and temperature
+                            throughout the decomposition process.</li>
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Allow the compost to mature until
+                            it becomes dark, crumbly, and earthy-smelling.</li>
+                        <li class="p-3 bg-slate-50 rounded-lg border border-slate-100">Use the finished compost around
+                            crops, vegetables, flowers, and fruit trees.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Composting Methods, Common Mistakes & Best Practices -->
+        <section class="py-12 md:py-16 bg-slate-100/50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl space-y-12">
+
+                <!-- Section Heading -->
+                <div class="text-center space-y-4 fade-in">
+                    <span
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-green-100 text-green-800 text-sm font-semibold tracking-wide shadow-sm">🌿
+                        Composting Techniques
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900">Composting Methods, Common
+                        Mistakes & Best Practices</h2>
+                    <p class="text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                        There are several ways to make compost depending on the available
+                        space, materials, and farming needs. Choosing the right composting
+                        method and avoiding common mistakes ensures faster decomposition
+                        and produces high-quality organic compost.
+                    </p>
+                </div>
+
+                <!-- Popular Composting Methods -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-8 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">
+                        PopularComposting Methods</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                        <!-- Pit Composting -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-hole"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Pit Composting</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Organic waste is placed in a shallow pit and covered
+                                with soil. This method is inexpensive, conserves moisture,
+                                and is widely used by farmers.
+                            </p>
+                        </div>
+
+                        <!-- Heap Composting -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Heap Composting</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Compost materials are stacked in piles above the ground.
+                                Regular turning improves airflow and speeds up decomposition.
+                            </p>
+                        </div>
+
+                        <!-- Bin Composting -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Bin Composting</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Organic waste is composted inside specially designed bins,
+                                making it suitable for homes, schools, and urban gardens.
+                            </p>
+                        </div>
+
+                        <!-- Trench Composting -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-road"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Trench Composting</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Kitchen and garden waste is buried directly in trenches
+                                where it decomposes naturally and enriches nearby soil.
+                            </p>
+                        </div>
+
+                        <!-- Vermicomposting -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-worm"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Vermicomposting</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Earthworms convert organic waste into nutrient-rich
+                                vermicompost much faster than traditional composting methods.
+                            </p>
+                        </div>
+
+                        <!-- Aerobic Composting -->
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-wind"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Aerobic Composting</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Compost is regularly turned to maintain oxygen levels,
+                                producing compost more quickly with minimal odor.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Common Mistakes -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-6 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">Common
+                        Composting Mistakes</h2>
+
+                    <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-xs">
+                        <table class="w-full text-left border-collapse">
+                            <thead
+                                class="bg-slate-50 text-slate-700 uppercase text-xs tracking-wider border-b border-slate-200">
+                                <tr>
+                                    <th class="p-4 font-semibold text-red-600">Mistake</th>
+                                    <th class="p-4 font-semibold text-green-700">How to Avoid It</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200 text-sm text-slate-600">
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Too much green material</td>
+                                    <td class="p-4">Balance green materials with dry brown materials.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Insufficient moisture</td>
+                                    <td class="p-4">Keep the compost damp but not waterlogged.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Poor aeration</td>
+                                    <td class="p-4">Turn the compost pile every 1–2 weeks.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Adding meat or dairy waste</td>
+                                    <td class="p-4">Use only biodegradable plant-based materials.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Ignoring temperature</td>
+                                    <td class="p-4">Monitor decomposition and adjust moisture or airflow if needed.</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50/80 transition-colors">
+                                    <td class="p-4 font-medium text-slate-900">Using diseased plants</td>
+                                    <td class="p-4">Keep infected plant material out of the compost pile.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Best Practices -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-6 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">Best
+                        Practices for High-Quality Compost</h2>
+
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-slate-700">
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            ♻️ Maintain a balanced mix of green and brown materials.</li>
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            💧 Keep the compost moist but avoid excessive water.</li>
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            🌬️ Turn the compost regularly to improve oxygen circulation.</li>
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            🌡️ Monitor temperature for efficient microbial activity.</li>
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            🍂 Chop large materials into smaller pieces for faster decomposition.</li>
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            🚫 Avoid plastics, metals, glass, oils, and chemically treated materials.</li>
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            🌱 Apply mature compost only after it becomes dark, crumbly, and earthy-smelling.</li>
+                        <li
+                            class="p-4 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-3 shadow-2xs">
+                            📅 Continue composting throughout the year for a constant supply of organic fertilizer.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion & Key Takeaways -->
+        <section class="py-12 md:py-16">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-4xl space-y-12">
+
+                <!-- Conclusion -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-6 fade-in">
+                    <span
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-green-100 text-green-800 text-sm font-semibold tracking-wide shadow-sm">✅
+                        Conclusion
+                    </span>
+
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">Turning
+                        Waste into Nature's Greatest Fertilizer</h2>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        Compost making is one of the simplest and most effective ways to recycle
+                        organic waste while improving soil fertility and supporting sustainable
+                        agriculture. By transforming kitchen scraps, crop residues, and garden
+                        waste into nutrient-rich compost, farmers and gardeners can produce
+                        healthier crops without relying heavily on chemical fertilizers.
+                    </p>
+
+                    <p class="text-slate-600 leading-relaxed">
+                        Whether practiced at home, on farms, or in community gardens, composting
+                        helps reduce waste, conserve natural resources, improve soil structure,
+                        and protect the environment. With proper composting techniques and regular
+                        maintenance, anyone can create high-quality organic compost that benefits
+                        both plants and the planet.
+                    </p>
+                </div>
+
+                <!-- Key Takeaways -->
+                <div class="bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100 space-y-8 fade-in">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">Key
+                        Takeaways</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-recycle"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Recycle Organic Waste</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Composting converts biodegradable waste into valuable organic
+                                fertilizer instead of sending it to landfills.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-slate-50 rounded-xl p-6 border border-slate-100 hover:shadow-md transition-all duration-300">
+                            <div
+                                class="w-12 h-12 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-lg font-semibold text-slate-900 mb-2">Enhance Soil Fertility</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Natural composting adds essential nutrients and builds robust biological activity for
+                                superior crop growth.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!--  Did You Know? -->
+                <div class="my-12 fade-in">
+                    <div
+                        class="bg-gradient-to-r from-green-50 to-emerald-50/50 border-l-4 border-green-600 rounded-r-2xl p-6 sm:p-8 shadow-sm border-y border-r border-slate-100">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-3">
+                            <span
+                                class="w-10 h-10 rounded-lg bg-green-100 text-green-600 flex items-center justify-center text-lg shadow-2xs">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </span>
+                            Did You Know?
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Nearly half of the waste produced in many households is biodegradable
+                            and can be composted instead of being discarded. Composting this
+                            organic waste reduces landfill waste while producing valuable
+                            fertilizer for gardens and farms.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Related Articles -->
+                <div class="my-16 fade-in space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 border-l-4 border-green-600 pl-4">Related
+                        Articles</h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        <!-- Card 1 -->
+                        <a href="vermicompost.html"
+                            class="bg-white rounded-2xl p-6 border border-slate-200/60 shadow-xs hover:shadow-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col group">
+                            <div class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-worm"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-bold text-slate-900 mb-2 group-hover:text-green-600 transition-colors">Vermicomposting
+                            </h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mt-auto">
+                                Discover how earthworms produce nutrient-rich vermicompost
+                                for healthy soils and sustainable farming.
+                            </p>
+                        </a>
+
+                        <!-- Card 2 -->
+                        <a href="organic-fertilizer.html"
+                            class="bg-white rounded-2xl p-6 border border-slate-200/60 shadow-xs hover:shadow-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col group">
+                            <div class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-flask-vial"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-bold text-slate-900 mb-2 group-hover:text-green-600 transition-colors">Organic Fertilizers
+                            </h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mt-auto">
+                                Learn about natural fertilizers that improve soil fertility
+                                and promote healthy crop growth.
+                            </p>
+                        </a>
+
+                        <!-- Card 3 -->
+                        <a href="soil-health.html"
+                            class="bg-white rounded-2xl p-6 border border-slate-200/60 shadow-xs hover:shadow-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col group">
+                            <div class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-bold text-slate-900 mb-2 group-hover:text-green-600 transition-colors">Soil Health
+                            </h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mt-auto">
+                                Explore how healthy soil supports better crop production
+                                and sustainable agriculture.
+                            </p>
+                        </a>
+
+                        <!-- Card 4 -->
+                        <a href="rainwater-harvesting.html"
+                            class="bg-white rounded-2xl p-6 border border-slate-200/60 shadow-xs hover:shadow-lg hover:-translate-y-1.5 transition-all duration-300 flex flex-col group">
+                            <div class="w-12 h-12 rounded-xl bg-green-100 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-cloud-rain"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-bold text-slate-900 mb-2 group-hover:text-green-600 transition-colors">Rainwater Harvesting
+                            </h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mt-auto">
+                                Learn how harvesting rainwater conserves water and supports
+                                efficient irrigation for farming.
+                            </p>
+                        </a>
+
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern
+                        agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a>
+                        </li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a>
+                        </li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                        </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank"
+                        rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+
+    <!-- Simple Scroll Fade-In Script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Hide preloader
+            const preloader = document.getElementById("preloader");
+            if (preloader) {
+                preloader.style.opacity = "0";
+                setTimeout(() => preloader.style.display = "none", 500);
+            }
+
+            // Intersection Observer for scroll animations
+            const observerOptions = {
+                root: null,
+                rootMargin: "0px",
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("appear");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll(".fade-in").forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+
+</html>

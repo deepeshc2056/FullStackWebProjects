@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Blogs | KisanSathi - Smart Organic Farming</title>
+    <meta name="description" content="Read practical blogs on organic farming, smart agriculture, composting, soil health, seasonal crops, and sustainable farming.">
+    <meta name="keywords" content="Organic Farming Blogs, Smart Farming, Agriculture Nepal, Compost, Soil Health">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/logos/favicon.png" type="image/png">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-300">
+        <div class="loader text-emerald-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" class="flex items-center gap-2 text-emerald-700 font-bold text-2xl tracking-tight">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navbar hidden lg:block">
+                <ul class="nav-links flex items-center gap-8 font-medium text-gray-600">
+                    <li><a href="index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="blog.html" class="active text-emerald-600 font-semibold relative after:absolute after:bottom-[-4px] after:left-0 after:w-full after:h-0.5 after:bg-emerald-600">Blog</a></li>
+                    <li><a href="categories.html" class="hover:text-emerald-600 transition-colors">Categories</a></li>
+                    <li><a href="technology.html" class="hover:text-emerald-600 transition-colors">Technology</a></li>
+                    <li><a href="resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions flex items-center gap-3">
+                <button class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn menu-btn lg:hidden w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer" aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Blog Hero Section -->
+        <section class="hero py-16 lg:py-24 bg-gradient-to-b from-emerald-50/50 to-white overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="hero-content grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+                    <!-- Hero Text -->
+                    <div class="hero-text fade-left space-y-6">
+                        <span class="hero-badge inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">📚 Our Blogs</span>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight leading-tight">Learn Smart Organic Farming</h1>
+                        <p class="text-lg text-gray-600 leading-relaxed">Explore practical guides, farming tips, and smart agriculture ideas.</p>
+                        <div class="hero-buttons flex flex-wrap gap-4 pt-2">
+                            <a href="#featured-blogs" class="btn btn-primary px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium shadow-lg shadow-emerald-600/20 transition-all">Explore Blogs</a>
+                            <a href="categories.html" class="btn btn-secondary px-6 py-3.5 rounded-xl bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 font-medium shadow-sm transition-all">Browse Categories</a>
+                        </div>
+                    </div>
+
+                    <!-- Hero Image -->
+                    <div class="hero-image fade-right relative">
+                        <img src="assets/images/blogs/blog-hero.png" alt="KisanSathi Blog" class="w-full h-auto rounded-3xl shadow-xl object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Blogs -->
+        <section class="featured-blogs py-16 lg:py-24" id="featured-blogs">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span class="section-tag inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 font-medium text-sm">⭐ Featured</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Featured Blogs</h2>
+                    <p class="text-gray-600">Explore our most popular farming guides.</p>
+                </div>
+
+                <!-- Blog Grid -->
+                <div class="blog-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Card 1 -->
+                    <article class="blog-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/organic-farming.jpg" alt="Organic Farming" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Organic Farming</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Organic Farming Basics</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Learn simple organic farming methods for healthy crops.</p>
+                            <a href="blogs/organic-farming-basics.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="blog-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/compost-making.jpg" alt="Compost Making" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Compost</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Compost Making</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Turn kitchen and garden waste into natural fertilizer.</p>
+                            <a href="blogs/compost-making.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="blog-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/soil-health.jpg" alt="Soil Health" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Soil Health</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Improve Soil Naturally</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Build fertile soil using safe and natural practices.</p>
+                            <a href="blogs/soil-health.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organic Farming Blogs-->
+        <section class="featured-blogs py-16 lg:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span class="section-tag inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">🌱 Organic Farming</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Organic Farming Blogs</h2>
+                    <p class="text-gray-600">Learn simple and natural farming techniques.</p>
+                </div>
+
+                <!-- Blog Grid -->
+                <div class="blog-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Card 1 -->
+                    <article class="blog-card bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/organic-fertilizer.jpg" alt="Organic Fertilizer" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Fertilizer</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Organic Fertilizer</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Improve soil naturally with homemade fertilizers.</p>
+                            <a href="blogs/organic-fertilizer.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="blog-card bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/vermicompost.jpg" alt="Vermicompost" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Compost</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Vermicompost Guide</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Make nutrient-rich compost using earthworms.</p>
+                            <a href="blogs/vermicompost.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="blog-card bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/crop-rotation.jpg" alt="Crop Rotation" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Crop Care</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Crop Rotation</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Keep your soil healthy by rotating crops each season.</p>
+                            <a href="blogs/crop-rotation.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart Farming Blogs-->
+        <section class="featured-blogs py-16 lg:py-24">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span class="section-tag inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-800 font-medium text-sm">🚜 Smart Farming</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Smart Farming Blogs</h2>
+                    <p class="text-gray-600">Discover simple technologies for modern farming.</p>
+                </div>
+
+                <!-- Blog Grid -->
+                <div class="blog-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Card 1 -->
+                    <article class="blog-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/smart-irrigation.jpg" alt="Smart Irrigation" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Irrigation</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Smart Irrigation</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Save water with efficient irrigation methods.</p>
+                            <a href="blogs/smart-irrigation.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="blog-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/greenhouse-basics.jpg" alt="Greenhouse Farming" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Greenhouse</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Greenhouse Basics</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Grow crops year-round in a protected environment.</p>
+                            <a href="blogs/greenhouse-basics.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="blog-card bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/unused-land.jpg" alt="Unused Land" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Land Use</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Revive Unused Land</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Turn unused land into a productive organic farm.</p>
+                            <a href="blogs/unused-land-guide.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seasonal Farming Blogs-->
+        <section class="featured-blogs py-16 lg:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Header -->
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span class="section-tag inline-block px-3 py-1 rounded-full bg-orange-100 text-orange-800 font-medium text-sm">🌾 Seasonal Farming</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Seasonal Farming Blogs</h2>
+                    <p class="text-gray-600">Grow the right crops in every season.</p>
+                </div>
+
+                <!-- Blog Grid -->
+                <div class="blog-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Card 1 -->
+                    <article class="blog-card fade-zoom bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/spring-vegetables.jpg" alt="Spring Vegetables" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Spring</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Spring Vegetables</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Best vegetables to grow during spring.</p>
+                            <a href="blogs/spring-vegetables.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="blog-card fade-zoom bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/summer-vegetables.jpg" alt="Summer Vegetables" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Summer</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Summer Vegetables</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Grow healthy vegetables in warm weather.</p>
+                            <a href="blogs/summer-vegetables.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="blog-card fade-zoom bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/winter-vegetables.jpg" alt="Winter Vegetables" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span class="blog-category text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 self-start px-2.5 py-1 rounded-md">Winter</span>
+                            <h3 class="text-xl font-bold text-gray-900 hover:text-emerald-600 transition-colors">Winter Vegetables</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed flex-grow">Discover crops that thrive in cooler seasons.</p>
+                            <a href="blogs/winter-vegetables.html" class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all pt-2">Read More
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="newsletter"></div>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern
+                        agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a>
+                        </li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a>
+                        </li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                            </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank" rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+</body>
+</html>
+
+</html>

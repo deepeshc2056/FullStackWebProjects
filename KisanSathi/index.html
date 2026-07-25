@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Basic Meta Information -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Website Title -->
+    <title>KisanSathi | Smart Organic Farming</title>
+
+    <!-- SEO Information -->
+    <meta name="description"
+        content="KisanSathi is a smart organic farming blog that shares sustainable farming practices, eco-friendly techniques, and simple agricultural technology." />
+    <meta name="keywords"
+        content="Organic Farming, Smart Farming, Nepal, Agriculture, Compost, Soil Health, Sustainable Farming" />
+    <meta name="author" content="Deepesh Chaudhary" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/logos/favicon.png" type="image/png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Page Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-300">
+        <div class="loader text-emerald-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="header sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" class="flex items-center gap-2 text-emerald-700 font-bold text-2xl tracking-tight">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navbar hidden lg:block">
+                <ul class="nav-links flex items-center gap-8 font-medium text-gray-600">
+                    <!-- Active on Home -->
+                    <li>
+                        <a href="index.html"
+                            class="active text-emerald-600 font-semibold relative after:absolute after:bottom-[-4px] after:left-0 after:w-full after:h-0.5 after:bg-emerald-600">Home
+                        </a>
+                    </li>
+                    <li><a href="about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="blog.html" class="hover:text-emerald-600 transition-colors">Blog</a></li>
+                    <li><a href="categories.html" class="hover:text-emerald-600 transition-colors">Categories</a></li>
+                    <li><a href="technology.html" class="hover:text-emerald-600 transition-colors">Technology</a></li>
+                    <li><a href="resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions flex items-center gap-3">
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button
+                    class="icon-btn menu-btn lg:hidden w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+
+        <section class="hero py-16 lg:py-24 bg-gradient-to-b from-emerald-50/50 to-white overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="hero-content grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <!-- Hero Text -->
+
+                    <div class="hero-text space-y-6">
+                        <span
+                            class="hero-badge inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">
+                            <i class="fa-solid fa-seedling animate-bounce"></i> Smart Organic Farming
+                        </span>
+                        <h1
+                            class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-950 tracking-tight leading-tight">
+                            Growing Naturally with Smart Technology</h1>
+                        <p class="text-lg text-gray-600 leading-relaxed">
+                            Discover practical organic farming techniques, eco-friendly
+                            solutions, and simple smart technologies that help farmers grow
+                            healthier crops while protecting nature.
+                        </p>
+                        <div class="hero-buttons flex flex-wrap gap-4 pt-2">
+                            <a href="blog.html"
+                                class="btn btn-primary px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium shadow-lg shadow-emerald-600/20 transition-all hover:-translate-y-0.5 animate-pulse">Explore
+                                Blogs</a>
+                            <a href="technology.html"
+                                class="btn btn-secondary px-6 py-3.5 rounded-xl bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 font-medium shadow-sm transition-all hover:-translate-y-0.5">Smart
+                                Technology</a>
+                        </div>
+                    </div>
+
+                    <!-- Hero Image -->
+                    <div class="hero-image relative">
+                        <img src="assets/hero/hero-image.png" alt="Farmer practicing smart organic farming"
+                            class="w-full h-auto rounded-3xl shadow-xl object-cover transition-transform duration-500 hover:scale-[1.02]" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Blogs Section -->
+        <section class="featured-blogs py-16 lg:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Section Heading -->
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span
+                        class="section-tag inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">🌿 Featured Articles 
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Learn Smart Organic Farming</h2>
+                    <p class="text-gray-600">
+                        Explore our latest articles on organic farming, sustainable
+                        agriculture, composting, smart technology, and eco-friendly
+                        farming practices.
+                    </p>
+                </div>
+
+                <!-- Blog Cards 1 -->
+                <div class="blog-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article
+                        class="blog-card bg-gray-50 rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/organic-farming.jpg" alt="Organic vegetable farming field"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span
+                                class="blog-category inline-block text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md self-start">
+                                Organic Farming </span>
+                            <h3 class="text-xl font-bold text-gray-900">Organic Farming Basics</h3>
+                            <p class="text-gray-600 text-sm flex-grow leading-relaxed">
+                                Learn the fundamentals of organic farming and discover how
+                                natural methods improve soil health and crop quality.
+                            </p>
+                            <a href="blogs/organic-farming-basics.html"
+                                class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors pt-2">Read More
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Card 2 -->
+                    <article
+                        class="blog-card bg-gray-50 rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/compost-making.jpg" alt="Organic compost preparation"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span
+                                class="blog-category inline-block text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md self-start">Composting</span>
+                            <h3 class="text-xl font-bold text-gray-900">Compost Making</h3>
+                            <p class="text-gray-600 text-sm flex-grow leading-relaxed">
+                                Learn how kitchen waste, dry leaves, and animal manure can be turned into nutrient-rich
+                                compost for healthier crops.
+                            </p>
+                            <a href="blogs/compost-making.html"
+                                class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors pt-2">Read More
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Card 3 -->
+                    <article
+                        class="blog-card bg-gray-50 rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div class="overflow-hidden h-52">
+                            <img src="assets/images/blogs/soil-health.jpg" alt="Healthy fertile soil for farming"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+                        </div>
+                        <div class="blog-content p-6 flex flex-col flex-grow space-y-4">
+                            <span
+                                class="blog-category inline-block text-xs font-semibold uppercase tracking-wider text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md self-start">Soil
+                                Health</span>
+                            <h3 class="text-xl font-bold text-gray-900">Improve Soil Naturally</h3>
+                            <p class="text-gray-600 text-sm flex-grow leading-relaxed">
+                                Discover simple organic techniques such as crop rotation, mulching, and natural
+                                fertilizers to keep your soil fertile.
+                            </p>
+                            <a href="blogs/soil-health.html"
+                                class="read-more inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors pt-2">Read More
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart Technology Section -->
+        <section class="smart-technology py-16 lg:py-24 bg-emerald-50/30">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span
+                        class="section-tag inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">🤖
+                        Smart Farming Technology</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Technology Helping Farmers Grow Better</h2>
+                    <p class="text-gray-600">
+                        Discover affordable smart technologies that help farmers save resources, improve productivity,
+                        and practice sustainable farming.
+                    </p>
+                </div>
+                <div class="technology-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <article
+                        class="technology-card bg-white rounded-2xl border border-gray-100 p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div
+                            class="technology-icon w-14 h-14 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Smart Irrigation</h3>
+                        <p class="text-gray-600 text-sm flex-grow leading-relaxed mb-6">
+                            Use efficient irrigation methods to reduce water waste and provide the right amount of water to crops.
+                        </p>
+                        <a href="technology.html"
+                            class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors">Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
+                    <article
+                        class="technology-card bg-white rounded-2xl border border-gray-100 p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div
+                            class="technology-icon w-14 h-14 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Soil Moisture Sensors</h3>
+                        <p class="text-gray-600 text-sm flex-grow leading-relaxed mb-6">
+                            Monitor soil moisture levels and know exactly when plants need water.
+                        </p>
+                        <a href="technology.html"
+                            class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors">Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
+                    <article
+                        class="technology-card bg-white rounded-2xl border border-gray-100 p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div
+                            class="technology-icon w-14 h-14 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-wifi"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">IoT in Agriculture</h3>
+                        <p class="text-gray-600 text-sm flex-grow leading-relaxed mb-6">
+                            Connect farming devices to monitor crops and collect useful farm data.
+                        </p>
+                        <a href="technology.html"
+                            class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors">Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
+                    <article
+                        class="technology-card bg-white rounded-2xl border border-gray-100 p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div
+                            class="technology-icon w-14 h-14 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">AI in Farming
+                        </h3>
+                        <p class="text-gray-600 text-sm flex-grow leading-relaxed mb-6">
+                            Use artificial intelligence to identify problems and improve farming decisions.
+                        </p>
+                        <a href="technology.html"
+                            class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:text-emerald-700 transition-colors">Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose KisanSathi Section -->
+        <section class="why-kisansathi py-16 lg:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span
+                        class="section-tag inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">🌱
+                        Why Choose KisanSathi</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Making Organic Farming Simple and Smart
+                    </h2>
+                    <p class="text-gray-600">
+                        KisanSathi helps farmers and learners understand sustainable agriculture through practical
+                        guides, smart farming ideas, and eco-friendly solutions.
+                    </p>
+                </div>
+                <div class="feature-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <article
+                        class="feature-card bg-gray-50 rounded-2xl border border-gray-100 p-8 text-center shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="feature-icon w-14 h-14 mx-auto mb-6 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Organic Knowledge</h3>
+                        <p class="text-gray-600 text-sm">
+                            Learn natural farming techniques that improve soil health and crop quality.
+                        </p>
+                    </article>
+                    <article
+                        class="feature-card bg-gray-50 rounded-2xl border border-gray-100 p-8 text-center shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="feature-icon w-14 h-14 mx-auto mb-6 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Sustainable Farming</h3>
+                        <p class="text-gray-600 text-sm">
+                            Discover eco-friendly methods that protect nature and reduce waste.
+                        </p>
+                    </article>
+                    <article
+                        class="feature-card bg-gray-50 rounded-2xl border border-gray-100 p-8 text-center shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="feature-icon w-14 h-14 mx-auto mb-6 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Smart Solutions</h3>
+                        <p class="text-gray-600 text-sm">
+                            Explore simple technologies that help farmers make better decisions.
+                        </p>
+                    </article>
+                    <article
+                        class="feature-card bg-gray-50 rounded-2xl border border-gray-100 p-8 text-center shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="feature-icon w-14 h-14 mx-auto mb-6 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-user-group"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Farmer Friendly</h3>
+                        <p class="text-gray-600 text-sm">
+                            Easy-to-understand farming knowledge for beginners and experienced farmers.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section py-16 lg:py-24 bg-emerald-900 text-white text-center relative overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="cta-content max-w-3xl mx-auto space-y-6">
+                    <div
+                        class="cta-icon inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-emerald-800 text-emerald-400 text-3xl mb-2 shadow-inner">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight"> Start Your Smart Organic
+                        Farming Journey</h2>
+                    <p class="text-emerald-100/80 text-lg leading-relaxed max-w-2xl mx-auto">
+                        Learn practical organic farming methods, improve soil health, and discover smart solutions
+                        to transform unused land into productive farms.
+                    </p>
+                    <div class="pt-4">
+                        <a href="blog.html"
+                            class="btn btn-primary inline-flex items-center gap-3 px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-semibold shadow-lg shadow-emerald-500/30 transition-all hover:-translate-y-0.5">Explore Blogs
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="newsletter"></div>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        KisanSathi is a smart organic farming platform that shares sustainable farming knowledge,
+                        eco-friendly practices, and simple agricultural technology.
+                    </p>
+                </div>
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li>
+                            <a href="index.html" class="hover:text-emerald-400 transition-colors">Home</a>
+                        </li>
+                        <li>
+                            <a href="about.html" class="hover:text-emerald-400 transition-colors">About</a>
+                        </li>
+                        <li>
+                            <a href="blog.html" class="hover:text-emerald-400 transition-colors">Blog</a>
+                        </li>
+                        <li>
+                            <a href="contact.html" class="hover:text-emerald-400 transition-colors">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Farming Topics</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li>
+                            <a href="#" class="hover:text-emerald-400 transition-colors">Organic Farming</a>
+                        </li>
+                        <li>
+                            <a href="#" class="hover:text-emerald-400 transition-colors">Soil Health</a>
+                        </li>
+                        <li>
+                            <a href="#" class="hover:text-emerald-400 transition-colors"> Compost Making</a>
+                        </li>
+                        <li>
+                            <a href="#" class="hover:text-emerald-400 transition-colors">Seasonal Crops</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">
+                        Resources
+                    </h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li>
+                            <a href="resources.html" class="hover:text-emerald-400 transition-colors">
+                                Farming Guides
+                            </a>
+                        </li>
+                        <li>
+                            <a href="technology.html" class="hover:text-emerald-400 transition-colors">
+                                Smart Technology
+                            </a>
+                        </li>
+                        <li>
+                            <a href="faq.html" class="hover:text-emerald-400 transition-colors">
+                                FAQ
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.html" class="hover:text-emerald-400 transition-colors">
+                                Support
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">
+                        Contact Us
+                    </h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot text-emerald-500"></i>
+                            Kathmandu, Nepal
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-emerald-500"></i>
+                            info@kisansathi.com
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-emerald-500"></i>
+                            +977 9809129722
+                        </li>
+                    </ul>
+                    <div class="footer-social flex items-center gap-3 pt-2">
+                        <a href="#" title="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                        <a href="#" title="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" title="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="#" title="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>
+                    © 2026 KisanSathi. | All Rights Reserved. | Created by <a href="istatech.com"
+                        class="text-emerald-400 hover:underline">ISTA TECH</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+    <!--  To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+</body>
+
+</html>

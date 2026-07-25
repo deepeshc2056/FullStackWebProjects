@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Organic Farming Basics | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Learn the basics of organic farming with KisanSathi. Discover principles, benefits, farming practices, organic inputs, and sustainable techniques for healthy crop production.">
+    <meta name="keywords"
+        content="Organic Farming Basics, Organic Agriculture, Sustainable Farming, Organic Crops, Organic Fertilizers, Soil Health, Eco-friendly Farming, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-poppins bg-slate-50 text-slate-700 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-500">
+        <div class="loader text-brand-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-2xl font-bold text-emerald-700 hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-8 font-medium text-slate-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <!-- Search -->
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <!-- Mobile Menu -->
+                <button
+                    class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Blog Hero -->
+        <section class="py-16 md:py-24 bg-gradient-to-b from-brand-50/50 to-transparent">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center space-y-6 animate-fade-in transition-all duration-700">
+
+                    <!-- Blog Badge -->
+                    <span
+                        class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold bg-brand-100 text-brand-700 shadow-sm">🌱
+                        Organic Agriculture
+                    </span>
+
+                    <!-- Blog Title -->
+                    <h1
+                        class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                        Organic Farming Basics: A Beginner's Guide to Sustainable Agriculture
+                    </h1>
+
+                    <!-- Blog Description -->
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+                        Learn the fundamentals of organic farming and discover how natural farming practices improve
+                        soil fertility, protect biodiversity, produce healthier food, and create a more sustainable
+                        agricultural system for future generations.
+                    </p>
+
+                    <!-- Blog Meta -->
+                    <div
+                        class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm text-slate-500 pt-2 font-medium">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-calendar text-brand-500"></i> July 2026
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-brand-500"></i> 10 min read
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-seedling text-brand-500"></i> Organic Farming
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Image & Introduction -->
+        <section class="pb-16 md:pb-24">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+                <!-- Featured Image -->
+                <div
+                    class="rounded-2xl overflow-hidden shadow-xl border border-slate-200/60 transform hover:scale-[1.01] transition-transform duration-500">
+                    <img src="../assets/images/blogs/organic-farming-basics.jpg" alt="Organic Farming Basics"
+                        class="w-full h-auto object-cover max-h-[450px]">
+                </div>
+
+                <!-- Introduction -->
+                <div class="space-y-6 bg-white p-6 sm:p-10 rounded-2xl shadow-sm border border-slate-100">
+                    <span
+                        class="block w-fit mx-auto px-3 py-1 rounded-lg text-xs font-semibold bg-brand-50 text-brand-600 border border-brand-100">🌿
+                        Introduction
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">What is Organic Farming?</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Organic farming is a sustainable agricultural system that relies on natural processes, organic
+                        materials, and ecological balance to grow healthy crops. Instead of using synthetic fertilizers,
+                        pesticides, and genetically modified organisms (GMOs), organic farming focuses on improving soil
+                        health, conserving biodiversity, and maintaining a healthy environment.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Farmers use compost, farmyard manure, crop rotation, biological pest control, green manure, and
+                        natural fertilizers to maintain soil fertility and produce nutritious food. Organic farming not
+                        only benefits consumers by providing chemical-free produce but also protects natural resources
+                        for future generations.
+                    </p>
+                </div>
+
+                <!-- Organic Farming at a Glance -->
+                <div class="space-y-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Organic Farming at a Glance</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                        <!-- Natural Inputs -->
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-brand-200 transition-all duration-300 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Natural Inputs</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Organic farming depends on compost, manure, biofertilizers, and natural pest control
+                                instead of synthetic chemicals.
+                            </p>
+                        </div>
+
+                        <!-- Healthy Soil -->
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-brand-200 transition-all duration-300 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Healthy Soil</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Maintaining fertile, living soil is the foundation of successful organic farming and
+                                sustainable crop production.
+                            </p>
+                        </div>
+
+                        <!-- Environmental Protection -->
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-brand-200 transition-all duration-300 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-earth-asia"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Eco-Friendly</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Organic agriculture protects biodiversity, reduces pollution, conserves water, and
+                                supports a healthier ecosystem.
+                            </p>
+                        </div>
+
+                        <!-- Better Food -->
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:border-brand-200 transition-all duration-300 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-apple-whole"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Healthy Food</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Crops produced through organic farming are grown without harmful chemical residues,
+                                making them safer for consumers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Objectives -->
+                <div class="bg-white p-6 sm:p-10 rounded-2xl shadow-sm border border-slate-100 space-y-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Objectives of Organic Farming</h2>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-slate-600">
+                        <li class="flex items-center space-x-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">🌱
+                            <span>Improve soil fertility through natural methods.</span>
+                        </li>
+                        <li class="flex items-center space-x-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">🌾
+                            <span>Produce safe, healthy, and nutritious food.</span>
+                        </li>
+                        <li class="flex items-center space-x-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">💧
+                            <span>Conserve water and natural resources efficiently.</span>
+                        </li>
+                        <li class="flex items-center space-x-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">🐝
+                            <span>Protect biodiversity and beneficial organisms.</span>
+                        </li>
+                        <li class="flex items-center space-x-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">♻️
+                            <span>Reduce dependence on synthetic fertilizers and pesticides.</span>
+                        </li>
+                        <li class="flex items-center space-x-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100">🌍
+                            <span>Promote environmentally sustainable agriculture.</span>
+                        </li>
+                        <li
+                            class="flex items-center space-x-3 bg-slate-50 p-3.5 rounded-xl border border-slate-100 sm:col-span-2">
+                            👨‍🌾
+                            <span>Support long-term farm productivity and profitability.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Principles & Benefits of Organic Farming -->
+        <section class="py-16 bg-brand-50/30 border-y border-brand-100/50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+                <!-- Section Heading -->
+                <div class="text-center space-y-4 max-w-2xl mx-auto">
+                    <span
+                        class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold bg-brand-100 text-brand-700 shadow-sm">🌱
+                        Core Principles
+                    </span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Principles & Benefits of Organic
+                        Farming</h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Organic farming is based on working with nature rather than against it. It promotes healthy
+                        ecosystems, improves soil fertility, conserves biodiversity, and produces safe, nutritious food
+                        using sustainable agricultural practices.
+                    </p>
+                </div>
+
+                <!-- Principles -->
+                <div class="space-y-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Core Principles of Organic Farming</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-heart-pulse"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Health</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Organic farming promotes healthy soil,
+                                healthy plants, healthy animals, and healthy people by minimizing harmful chemical
+                                inputs.</p>
+                        </div>
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-earth-asia"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Ecology</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Farming practices should work in harmony
+                                with natural ecosystems while protecting biodiversity and ecological balance.</p>
+                        </div>
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Fairness</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Organic farming encourages fair
+                                relationships among farmers, consumers, workers, and the environment.</p>
+                        </div>
+                        <div
+                            class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Care</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed">Natural resources should be managed
+                                responsibly to protect future generations and maintain long-term sustainability.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparison Table -->
+                <div class="space-y-6">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Organic Farming vs Conventional Farming
+                    </h2>
+                    <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-brand-600 text-white font-semibold">
+                                    <th class="p-4 sm:p-5 text-sm">Organic Farming</th>
+                                    <th class="p-4 sm:p-5 text-sm">Conventional Farming</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100 text-sm text-slate-600">
+                                <tr class="hover:bg-slate-50 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Uses natural fertilizers and
+                                        compost</td>
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Uses synthetic fertilizers</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Natural pest management</td>
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Chemical pesticides</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Improves long-term soil fertility
+                                    </td>
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">May degrade soil quality over time
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Protects biodiversity</td>
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Can reduce biodiversity</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Environmentally sustainable</td>
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Higher environmental impact</td>
+                                </tr>
+                                <tr class="hover:bg-slate-50 transition-colors">
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Chemical-free crop production</td>
+                                    <td class="p-4 sm:p-5 font-medium text-slate-800">Relies on synthetic inputs</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organic Farming Practices & Organic Inputs -->
+        <section class="py-16 md:py-24 bg-gradient-to-b from-green-50/50 to-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+                <!-- Section Heading -->
+                <div
+                    class="text-center max-w-3xl mx-auto space-y-4 transition-all duration-700 transform translate-y-0 opacity-100 hover:scale-[1.01]">
+                    <span
+                        class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold bg-green-100 text-green-800 shadow-sm">🚜
+                        Organic Practices
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
+                        Organic Farming Practices & Organic Inputs
+                    </h2>
+                    <p class="text-base sm:text-lg text-gray-600 leading-relaxed">
+                        Successful organic farming depends on sustainable cultivation
+                        practices and the use of natural inputs that maintain soil fertility,
+                        protect crops, and conserve the environment without relying on
+                        synthetic chemicals.
+                    </p>
+                </div>
+
+                <!-- Organic Farming Practices -->
+                <div class="space-y-8 transition-all duration-700">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">
+                        Common Organic Farming Practices
+                    </h2>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                        <!-- Crop Rotation -->
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div>
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-repeat"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Crop Rotation</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Different crops are grown in succession to improve soil
+                                    fertility, reduce pests, and minimize plant diseases.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mixed Cropping -->
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div>
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-seedling"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Mixed Cropping</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Growing multiple crops together increases biodiversity,
+                                    reduces pest attacks, and makes better use of available land.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Composting -->
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div>
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-recycle"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Composting</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Organic waste is converted into nutrient-rich compost that
+                                    naturally improves soil fertility and plant growth.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mulching -->
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div>
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-leaf"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Mulching</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Covering the soil with straw, leaves, or crop residues helps
+                                    retain moisture, suppress weeds, and regulate soil temperature.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Biological Pest Control -->
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div>
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-bug"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Biological Pest Control</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Beneficial insects, birds, and microorganisms naturally
+                                    control pests without the use of chemical pesticides.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Green Manuring -->
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div>
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-tree"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900 mb-2">Green Manuring</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Green crops such as legumes are grown and incorporated into
+                                    the soil to increase organic matter and nitrogen levels.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organic Inputs -->
+                <div class="space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">
+                        Essential Organic Inputs
+                    </h2>
+
+                    <div class="overflow-x-auto bg-white rounded-2xl shadow-sm border border-gray-100">
+                        <table class="min-w-full divide-y divide-gray-200 text-left">
+                            <thead class="bg-gray-50 text-gray-700 uppercase text-xs tracking-wider font-semibold">
+                                <tr>
+                                    <th class="px-6 py-4">Organic Input</th>
+                                    <th class="px-6 py-4">Purpose</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200 text-gray-600 text-sm sm:text-base">
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Compost</td>
+                                    <td class="px-6 py-4">Improves soil fertility and microbial activity.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Farmyard Manure (FYM)</td>
+                                    <td class="px-6 py-4">Provides essential nutrients and organic matter.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Vermicompost</td>
+                                    <td class="px-6 py-4">Enhances soil structure and nutrient availability.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Green Manure</td>
+                                    <td class="px-6 py-4">Adds nitrogen and improves soil quality.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Biofertilizers</td>
+                                    <td class="px-6 py-4">Increase nutrient availability through beneficial
+                                        microorganisms.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Biopesticides</td>
+                                    <td class="px-6 py-4">Protect crops using naturally occurring organisms and plant
+                                        extracts.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Neem Cake</td>
+                                    <td class="px-6 py-4">Acts as both an organic fertilizer and natural pest repellent.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Organic Farming Cycle -->
+                <div class="space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">
+                        Organic Farming Cycle
+                    </h2>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">1. Prepare Healthy Soil</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Enrich the soil using compost, manure, and other organic
+                                materials before planting.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">2. Plant Quality Seeds</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Use disease-free, preferably organic seeds suited to local
+                                climate and growing conditions.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-droplet"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">3. Maintain Crops Naturally</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Apply mulching, irrigation, biological pest control,
+                                and natural fertilizers throughout the growing season.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">4. Harvest & Recycle</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Harvest mature crops and recycle crop residues into compost
+                                for the next farming season.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Challenges, Best Practices & Tips -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+                <!-- Section Heading -->
+                <div class="text-center max-w-3xl mx-auto space-y-4">
+                    <span
+                        class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold bg-green-100 text-green-800 shadow-sm">🌾
+                        Smart Organic Farming
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
+                        Challenges, Best Practices & Tips for Beginners
+                    </h2>
+                    <p class="text-base sm:text-lg text-gray-600 leading-relaxed">
+                        Although organic farming provides numerous environmental and health
+                        benefits, it also presents certain challenges. Understanding these
+                        challenges and following proven best practices helps farmers establish
+                        productive and sustainable organic farms.
+                    </p>
+                </div>
+
+                <!-- Challenges -->
+                <div class="space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">
+                        Common Challenges in Organic Farming
+                    </h2>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Lower Initial Yield</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Crop production may be lower during the transition period
+                                while soil health gradually improves under organic practices.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-bug"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Pest & Disease Management</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Controlling pests without synthetic pesticides requires
+                                continuous monitoring and the use of biological control methods.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-scissors"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Weed Management</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Organic farms often rely on manual weeding, mulching,
+                                and crop rotation instead of chemical herbicides.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-people-group"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Higher Labor Requirement</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Organic farming usually requires more manual work for
+                                composting, weed removal, pest monitoring, and soil care.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Organic Certification</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Farmers seeking certified organic products must follow
+                                strict standards and maintain proper farm records.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Need for Knowledge</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Organic farming requires a good understanding of soil,
+                                crops, composting, biological pest control, and seasonal planning.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Best Practices -->
+                <div class="space-y-8 bg-green-50/30 rounded-3xl p-6 sm:p-10 border border-green-100">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">
+                        Best Practices for Successful Organic Farming
+                    </h2>
+
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-700 text-base">
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">🌱
+                            Build healthy soil using compost, farmyard manure, and green manure.</li>
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">♻️
+                            Practice crop rotation every season to maintain soil fertility.</li>
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">🐞
+                            Encourage beneficial insects for natural pest control.</li>
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">🍂
+                            Apply mulch to conserve soil moisture and suppress weeds.</li>
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">💧
+                            Use water efficiently through drip irrigation and rainwater harvesting.</li>
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">🌾
+                            Select crop varieties suited to the local climate and soil.</li>
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">🧪
+                            Monitor crop health regularly to detect problems early.</li>
+                        <li class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border border-gray-100">📚
+                            Continue learning new organic farming techniques and innovations.</li>
+                    </ul>
+                </div>
+
+                <!-- Tips for Beginners -->
+                <div class="space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">Tips for
+                        Beginners</h2>
+
+                    <div class="overflow-x-auto bg-white rounded-2xl shadow-sm border border-gray-100">
+                        <table class="min-w-full divide-y divide-gray-200 text-left">
+                            <thead class="bg-gray-50 text-gray-700 uppercase text-xs tracking-wider font-semibold">
+                                <tr>
+                                    <th class="px-6 py-4">Tip</th>
+                                    <th class="px-6 py-4">Why It Matters</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200 text-gray-600 text-sm sm:text-base">
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Start with a small plot</td>
+                                    <td class="px-6 py-4">Allows you to gain experience before expanding.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Prepare compost first</td>
+                                    <td class="px-6 py-4">Healthy soil is the foundation of organic farming.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Choose easy crops</td>
+                                    <td class="px-6 py-4">Vegetables like spinach, beans, tomatoes, and radishes are
+                                        beginner-friendly.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Observe your field regularly</td>
+                                    <td class="px-6 py-4">Early detection of pests and diseases prevents major crop
+                                        losses.</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Keep farming records</td>
+                                    <td class="px-6 py-4">Helps improve planning and supports organic certification.
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-gray-900">Learn continuously</td>
+                                    <td class="px-6 py-4">Organic farming evolves through experience, training, and
+                                        observation.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Success Factors -->
+                <div class="space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">Key
+                        Success Factors</h2>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Healthy Soil</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Fertile soil with abundant organic matter supports vigorous
+                                crop growth and long-term productivity.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-droplet"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Efficient Water Use</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Proper irrigation and water conservation improve crop health
+                                and reduce water wastage.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Natural Resource Management</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Conserving biodiversity, recycling organic waste, and protecting
+                                ecosystems strengthen farm sustainability.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-gray-50/50 rounded-2xl p-6 border border-gray-100 hover:bg-white hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Continuous Improvement</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Successful organic farmers observe, learn, adapt, and improve
+                                their farming practices every season.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion, Key Takeaways & Related Articles -->
+        <section class="py-16 md:py-24 bg-gray-50/50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+                <!-- Conclusion -->
+                <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-gray-100 space-y-6">
+                    <div class="space-y-3">
+                        <span
+                            class="flex w-fit mx-auto items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold bg-green-100 text-green-800 shadow-sm">
+                            🌱 Final Thoughts
+                        </span>
+                        <h2 class="text-3xl font-extrabold text-gray-900">Conclusion</h2>
+                    </div>
+                    <div class="space-y-4 text-gray-600 text-base sm:text-lg leading-relaxed">
+                        <p>
+                            Organic farming is more than simply avoiding synthetic fertilizers and
+                            pesticides—it is a complete farming system that works in harmony with
+                            nature. By improving soil health, conserving water, encouraging
+                            biodiversity, and using natural farming practices, organic agriculture
+                            creates healthier crops while protecting the environment for future
+                            generations.
+                        </p>
+                        <p>
+                            Whether you are a home gardener, a student, or a commercial farmer,
+                            adopting organic farming practices can lead to sustainable food
+                            production, healthier ecosystems, and long-term agricultural success.
+                            Even small changes, such as composting kitchen waste or reducing
+                            chemical inputs, can make a meaningful difference.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Key Takeaways -->
+                <div class="space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">Key
+                        Takeaways</h2>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-seedling"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Healthy Soil First</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Organic farming begins with fertile, living soil enriched
+                                through compost, manure, and organic matter.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Natural Farming</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Natural fertilizers, biological pest control, and crop
+                                rotation replace harmful synthetic chemicals.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-earth-asia"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Environmental Protection</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Organic farming conserves biodiversity, improves water
+                                quality, and reduces environmental pollution.
+                            </p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 group">
+                            <div
+                                class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl mb-4 group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2">Long-Term Sustainability</h3>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                Sustainable farming practices help maintain productivity and
+                                food security for future generations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Related Articles -->
+                <div class="space-y-8">
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 border-l-4 border-green-600 pl-4">Related
+                        Articles</h2>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+
+                        <!-- Compost Making -->
+                        <article
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div class="space-y-4">
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-recycle"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900">Compost Making</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Learn how organic waste is converted into nutrient-rich compost
+                                    that naturally improves soil fertility.
+                                </p>
+                            </div>
+                            <div class="pt-6">
+                                <a href="compost-making.html"
+                                    class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-green-600 text-white font-medium hover:bg-green-700 transition-colors shadow-sm">Read
+                                    Article
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Soil Health -->
+                        <article
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div class="space-y-4">
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-mound"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900">Soil Health</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Understand the importance of healthy soil and practical ways
+                                    to improve its fertility naturally.
+                                </p>
+                            </div>
+                            <div class="pt-6">
+                                <a href="soil-health.html"
+                                    class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-green-600 text-white font-medium hover:bg-green-700 transition-colors shadow-sm">Read
+                                    Article
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Vermicomposting -->
+                        <article
+                            class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1.5 border border-gray-100 flex flex-col justify-between group">
+                            <div class="space-y-4">
+                                <div
+                                    class="w-12 h-12 rounded-xl bg-green-50 text-green-600 flex items-center justify-center text-xl group-hover:bg-green-600 group-hover:text-white transition-colors duration-300">
+                                    <i class="fa-solid fa-worm"></i>
+                                </div>
+                                <h3 class="text-xl font-semibold text-gray-900">Vermicomposting</h3>
+                                <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                                    Discover how earthworms transform organic waste into premium
+                                    compost for healthier crops.
+                                </p>
+                            </div>
+                            <div class="pt-6">
+                                <a href="vermicompost.html"
+                                    class="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-green-600 text-white font-medium hover:bg-green-700 transition-colors shadow-sm">Read
+                                    Article
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern
+                        agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a>
+                        </li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a>
+                        </li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                        </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank"
+                        rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Crop Rotation | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Learn how the Internet of Things (Crop Rotation) is transforming modern agriculture through smart sensors, automation, real-time monitoring, and precision farming.">
+    <meta name="keywords"
+        content="Crop Rotation Agriculture, Internet of Things, Smart Farming, Precision Agriculture, Smart Sensors, Agriculture Technology, Smart Irrigation, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        /* Custom Font Family Integration */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-500">
+        <div class="loader text-emerald-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-2xl font-bold text-emerald-700 hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-8 font-medium text-slate-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <!-- Search -->
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <!-- Mobile Menu -->
+                <button
+                    class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Crop Rotation Hero -->
+        <section
+            class="relative overflow-hidden bg-gradient-to-b from-emerald-900 to-slate-900 py-20 text-white lg:py-28">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-3xl text-center animate-fade-in transition-all duration-700">
+
+                    <!-- Blog Badge -->
+                    <span
+                        class="mb-4 inline-flex items-center gap-2 rounded-full bg-emerald-500/20 px-4 py-1.5 text-sm font-medium text-emerald-300 ring-1 ring-inset ring-emerald-500/30">
+                        🌾 Sustainable Farming
+                    </span>
+
+                    <!-- Blog Title -->
+                    <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl">
+                        Crop Rotation: A Sustainable Practice for Healthier Soil and Better Harvests
+                    </h1>
+
+                    <!-- Blog Description -->
+                    <p class="mt-6 text-lg leading-relaxed text-slate-300">
+                        Discover how crop rotation improves soil fertility, reduces pests and diseases,
+                        minimizes weed growth, and increases crop productivity. Learn the principles,
+                        benefits, and best practices of rotating different crops to maintain healthy soil
+                        and achieve sustainable farming for long-term agricultural success.
+                    </p>
+
+                    <!-- Blog Meta -->
+                    <div class="mt-8 flex flex-wrap items-center justify-center gap-6 text-sm text-slate-300">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-calendar text-emerald-400"></i>July 2026
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-regular fa-clock text-emerald-400"></i>8 min read
+                        </span>
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-seedling text-emerald-400"></i>Crop Management
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Blog Content & Sidebar Layout -->
+        <section class="py-16 lg:py-24">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+
+                    <!-- Blog Article -->
+                    <article class="lg:col-span-2 space-y-8 text-slate-700 leading-relaxed">
+
+                        <!-- Featured Image -->
+                        <img src="../assets/blogs/crop-rotation.jpg" alt="Crop Rotation"
+                            class="w-full rounded-2xl shadow-md object-h-auto mb-8 transition-transform duration-300 hover:scale-[1.01]">
+
+                        <!-- Introduction -->
+                        <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-emerald-600 pl-4">Introduction
+                        </h2>
+                        <p>
+                            Crop rotation is a sustainable farming practice that involves growing different types of
+                            crops on the same field in a planned sequence over different growing seasons. By alternating
+                            crops with different
+                            nutrient requirements and growth characteristics, farmers can naturally improve soil
+                            fertility, reduce pest and
+                            disease buildup, and maintain long-term agricultural productivity.
+                        </p>
+                        <p>
+                            A well-planned crop rotation system helps conserve soil nutrients, improves soil structure,
+                            minimizes weed growth, and reduces the need for chemical fertilizers and pesticides. This
+                            environmentally
+                            friendly practice supports sustainable agriculture while increasing crop yields, protecting
+                            natural resources,
+                            and promoting healthier farming ecosystems.
+                        </p>
+
+                        <!-- What is Crop Rotation -->
+                        <h2 class="text-2xl font-bold text-slate-900 border-l-4 border-emerald-600 pl-4 pt-4">
+                            What is Crop Rotation?
+                        </h2>
+                        <p>
+                            Crop rotation is the agricultural practice of growing different types of crops on the same
+                            piece of land in a planned sequence over successive growing seasons. Instead of planting the
+                            same crop
+                            repeatedly, farmers alternate crops such as cereals, legumes, vegetables, and root crops to
+                            maintain soil health and
+                            improve farm productivity.
+                        </p>
+                        <p>
+                            Each crop has unique nutrient requirements and contributes differently to the soil. By
+                            rotating crops, farmers can naturally replenish soil nutrients, break the life cycles of
+                            pests and diseases, reduce
+                            weed growth, and decrease dependence on chemical fertilizers and pesticides. This
+                            sustainable farming
+                            technique helps ensure healthier crops, higher yields, and long-term environmental
+                            conservation.
+                        </p>
+
+                        <!-- Why Crop Rotation Matters Card -->
+                        <div class="my-8 rounded-2xl bg-emerald-50 p-6 sm:p-8 border border-emerald-100 shadow-sm">
+                            <h3 class="text-xl font-bold text-emerald-900 mb-4 flex items-center gap-2">
+                                🌱 Why Crop Rotation Matters in Agriculture
+                            </h3>
+
+                            <ul class="space-y-3 text-slate-700">
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                    Improves soil fertility by naturally restoring essential nutrients.
+                                </li>
+
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                    Breaks the life cycles of pests and plant diseases.
+                                </li>
+
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                    Reduces weed growth and lowers the need for chemical herbicides.
+                                </li>
+
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                    Increases crop yields while reducing dependence on synthetic fertilizers.
+                                </li>
+
+                                <li class="flex items-start gap-3">
+                                    <i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                    Supports sustainable farming and protects long-term soil health.
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Blog Sidebar -->
+                    <aside class="space-y-8">
+                        <!-- Quick Facts -->
+                        <div class="rounded-2xl bg-white p-6 shadow-md border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Quick Facts
+                            </h3>
+                            <ul class="space-y-3 text-slate-600">
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-microchip text-emerald-600 w-5"></i><span>Technology:
+                                        Crop Rotation</span></li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-wifi text-emerald-600 w-5"></i><span>Connectivity:
+                                        Internet</span></li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-seedling text-emerald-600 w-5"></i><span>Farming Type:
+                                        Precision Farming</span></li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-chart-line text-emerald-600 w-5"></i><span>Purpose: Smart
+                                        Farm Management</span></li>
+                            </ul>
+                        </div>
+
+                        <!-- Tags -->
+                        <div class="rounded-2xl bg-white p-6 shadow-md border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Tags</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="#"
+                                    class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-600 transition hover:bg-emerald-600 hover:text-white">Crop
+                                    Rotation</a>
+                                <a href="#"
+                                    class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-600 transition hover:bg-emerald-600 hover:text-white">Smart
+                                    Farming</a>
+                                <a href="#"
+                                    class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-600 transition hover:bg-emerald-600 hover:text-white">Agriculture</a>
+                                <a href="#"
+                                    class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-600 transition hover:bg-emerald-600 hover:text-white">Automation</a>
+                                <a href="#"
+                                    class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-600 transition hover:bg-emerald-600 hover:text-white">Precision
+                                    Farming</a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Benefits Section -->
+        <section class="bg-slate-100 py-16 lg:py-24">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-3xl text-center mb-16">
+                    <span
+                        class="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-1.5 text-sm font-semibold text-emerald-800">
+                        🌱 Key Benefits
+                    </span>
+
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+                        Benefits of Crop Rotation
+                    </h2>
+
+                    <p class="mt-4 text-lg text-slate-600">
+                        Crop rotation is one of the most effective sustainable farming practices. By growing different
+                        crops in
+                        a planned sequence, farmers can improve soil health, increase productivity, reduce pests, and
+                        minimize
+                        dependence on chemical inputs while protecting the environment.
+                    </p>
+                </div>
+
+                <!-- Grid Cards -->
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                    <!-- Card 1 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-seedling text-xl"></i>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Improves Soil Fertility</h3>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Rotating crops naturally restores soil nutrients, especially when legumes are included in
+                            the
+                            rotation, reducing nutrient depletion.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-chart-line text-xl"></i>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Increases Crop Yield</h3>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Healthier soil and fewer pest problems create better growing conditions, leading to higher
+                            crop
+                            productivity over time.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-bug text-xl"></i>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Controls Pests & Diseases</h3>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Changing crops each season interrupts the life cycles of pests and diseases, reducing
+                            infestations
+                            without relying heavily on pesticides.
+                        </p>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-leaf text-xl"></i>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Reduces Weed Growth</h3>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Different crop types compete with weeds in different ways, helping suppress weed populations
+                            and
+                            lowering herbicide use.
+                        </p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-coins text-xl"></i>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Reduces Farming Costs</h3>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Better soil fertility and natural pest control reduce the need for chemical fertilizers,
+                            pesticides, and other costly farm inputs.
+                        </p>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-earth-americas text-xl"></i>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Promotes Sustainable Farming</h3>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Crop rotation protects soil health, conserves natural resources, supports biodiversity, and
+                            ensures
+                            productive farmland for future generations.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Components of Crop Rotation -->
+        <section class="py-16 lg:py-24 bg-slate-50">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-3xl text-center mb-16">
+                    <span
+                        class="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-1.5 text-sm font-semibold text-emerald-800">🌾
+                        Components</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+                        Components of Crop Rotation
+                    </h2>
+                    <p class="mt-4 text-lg text-slate-600">
+                        A successful crop rotation system is based on careful planning, crop diversity, and sustainable
+                        farming practices. These key components help maintain soil fertility, reduce pests, and improve
+                        agricultural productivity.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                    <!-- Component 1 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-seedling text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Crop Diversity</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Growing different crops in succession helps improve soil fertility, breaks pest cycles, and
+                            reduces the risk of crop failure.
+                        </p>
+                    </div>
+
+                    <!-- Component 2 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-leaf text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Legume Crops</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Legumes such as beans, peas, and lentils naturally fix nitrogen in the soil, enriching it
+                            for
+                            the crops that follow.
+                        </p>
+                    </div>
+
+                    <!-- Component 3 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-mountain text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Soil Management</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Healthy soil is the foundation of crop rotation. Regular addition of organic matter and
+                            proper
+                            soil care improve fertility and water retention.
+                        </p>
+                    </div>
+
+                    <!-- Component 4 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-calendar-days text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Rotation Planning</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Planning the sequence of crops according to seasons and nutrient requirements ensures better
+                            productivity and sustainable land use.
+                        </p>
+                    </div>
+
+                    <!-- Component 5 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-bug text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Pest & Disease Control</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Rotating crops prevents pests and diseases from becoming established by interrupting their
+                            life
+                            cycles and reducing their food sources.
+                        </p>
+                    </div>
+
+                    <!-- Component 6 -->
+                    <div
+                        class="group rounded-2xl bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-100 text-emerald-600 transition-colors group-hover:bg-emerald-600 group-hover:text-white">
+                            <i class="fa-solid fa-wheat-awn text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Balanced Crop Sequence</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Alternating cereals, legumes, root crops, and vegetables helps maintain soil nutrients,
+                            improves yields, and supports long-term agricultural sustainability.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- How Crop Rotation Works in Agriculture -->
+        <section class="py-16 lg:py-24 bg-white">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-3xl text-center mb-16">
+                    <span
+                        class="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-1.5 text-sm font-semibold text-emerald-800">⚙️
+                        Step-by-Step Process</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">How Crop Rotation Works in
+                        Agriculture</h2>
+                    <p class="mt-4 text-lg text-slate-600">
+                        Crop Rotation systems collect field data, analyze it, and automate farm operations to improve
+                        efficiency,
+                        productivity, and sustainability.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                    <!-- Step 1 -->
+                    <div class="rounded-2xl bg-slate-50 p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2 text-emerald-700">①
+                            Collect Field Data</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Smart sensors installed throughout the farm monitor soil moisture, temperature, humidity, pH
+                            level, light intensity, and other environmental conditions in real time.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="rounded-2xl bg-slate-50 p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2 text-emerald-700">②
+                            Transmit the Data</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            The collected information is transmitted wirelessly using technologies such as Wi-Fi,
+                            LoRaWAN, Zigbee, Bluetooth, GSM, or NB-Crop Rotation to a gateway or cloud platform.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="rounded-2xl bg-slate-50 p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2 text-emerald-700">③
+                            Process & Analyze</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Cloud platforms or edge devices analyze the incoming data to detect field conditions,
+                            identify problems, and generate useful recommendations.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="rounded-2xl bg-slate-50 p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2 text-emerald-700">④
+                            Notify the Farmer</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Farmers receive real-time alerts through mobile applications or dashboards about irrigation,
+                            weather changes, equipment status, and crop health.
+                        </p>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="rounded-2xl bg-slate-50 p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2 text-emerald-700">⑤
+                            Automate Operations</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Crop Rotation devices automatically control irrigation pumps, greenhouse fans, fertigation
+                            systems, or
+                            lighting based on predefined conditions.
+                        </p>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="rounded-2xl bg-slate-50 p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2 text-emerald-700">⑥
+                            Improve Productivity</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Continuous monitoring and data-driven decisions help save water, reduce production costs,
+                            increase crop yields, and promote sustainable farming.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advantages & Limitations -->
+        <section class="py-16 lg:py-24 bg-slate-50">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-3xl text-center mb-16">
+                    <span
+                        class="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-1.5 text-sm font-semibold text-emerald-800">⚖️
+                        Pros & Cons</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Advantages & Limitations of
+                        Crop Rotation</h2>
+                    <p class="mt-4 text-lg text-slate-600">
+                        Crop Rotation technology offers numerous benefits for modern farming, but it also comes with
+                        certain
+                        challenges. Understanding both helps farmers make better decisions before implementing smart
+                        agriculture solutions.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
+
+                    <!-- Advantages -->
+                    <div class="rounded-2xl bg-white p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-emerald-700 mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i>Advantages
+                        </h3>
+                        <ul class="space-y-3 text-slate-600">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Provides real-time monitoring of crops and soil conditions.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Optimizes water usage through smart irrigation systems.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Reduces labor requirements with automation.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Improves crop productivity and quality.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Detects diseases and pests at an early stage.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Supports data-driven farming decisions.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-emerald-600 mt-1"></i>
+                                Minimizes resource wastage and production costs.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Limitations -->
+                    <div class="rounded-2xl bg-white p-8 shadow-sm border border-slate-200/60">
+                        <h3 class="text-xl font-bold text-rose-600 mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-xmark"></i>Limitations
+                        </h3>
+                        <ul class="space-y-3 text-slate-600">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> High
+                                initial investment for Crop Rotation devices and sensors.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                                Requires stable internet or network connectivity.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                                Regular maintenance of sensors is necessary.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                                Farmers may require technical knowledge and training.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                                Power supply issues can affect system performance.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i> Data
+                                privacy and cybersecurity risks may arise.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-rose-500 mt-1"></i>
+                                System failures can interrupt automated operations.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Common Mistakes -->
+        <section class="py-16 lg:py-24 bg-white">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-3xl text-center mb-16">
+                    <span
+                        class="mb-3 inline-block rounded-full bg-amber-100 px-4 py-1.5 text-sm font-semibold text-amber-800">⚠️
+                        Avoid These Mistakes</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Common Mistakes in Crop
+                        Rotation
+                        Agriculture</h2>
+                    <p class="mt-4 text-lg text-slate-600">
+                        While Crop Rotation can significantly improve farming efficiency, improper implementation or
+                        poor
+                        maintenance can reduce its effectiveness. Avoid these common mistakes to get the best results
+                        from smart farming technologies.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                    <!-- Mistake 1 -->
+                    <div
+                        class="group rounded-2xl bg-slate-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 transition-colors group-hover:bg-amber-600 group-hover:text-white">
+                            <i class="fa-solid fa-wifi text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Poor Internet Connectivity</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Unstable or weak network connections prevent Crop Rotation devices from transmitting
+                            real-time data,
+                            reducing system reliability.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 2 -->
+                    <div
+                        class="group rounded-2xl bg-slate-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 transition-colors group-hover:bg-amber-600 group-hover:text-white">
+                            <i class="fa-solid fa-battery-half text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Ignoring Power Supply</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Failing to provide reliable power or backup batteries can interrupt sensor operation and
+                            data collection.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 3 -->
+                    <div
+                        class="group rounded-2xl bg-slate-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 transition-colors group-hover:bg-amber-600 group-hover:text-white">
+                            <i class="fa-solid fa-screwdriver-wrench text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Lack of Maintenance</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Dirty or damaged sensors provide inaccurate readings, affecting irrigation, monitoring, and
+                            decision-making.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 4 -->
+                    <div
+                        class="group rounded-2xl bg-slate-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 transition-colors group-hover:bg-amber-600 group-hover:text-white">
+                            <i class="fa-solid fa-chart-line text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Ignoring Data Analysis</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Collecting data without analyzing it prevents farmers from making informed decisions to
+                            improve productivity.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 5 -->
+                    <div
+                        class="group rounded-2xl bg-slate-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 transition-colors group-hover:bg-amber-600 group-hover:text-white">
+                            <i class="fa-solid fa-user-graduate text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Insufficient Training</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Farmers and operators should understand how Crop Rotation systems work to use the technology
+                            efficiently and avoid operational errors.
+                        </p>
+                    </div>
+
+                    <!-- Mistake 6 -->
+                    <div
+                        class="group rounded-2xl bg-slate-50 p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60">
+                        <div
+                            class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-amber-100 text-amber-600 transition-colors group-hover:bg-amber-600 group-hover:text-white">
+                            <i class="fa-solid fa-shield-halved text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Weak Cybersecurity</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Not protecting Crop Rotation devices and cloud platforms can expose farm data to cyber
+                            threats and
+                            unauthorized access.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Blogs -->
+        <section class="py-16 lg:py-24 bg-slate-50">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-3xl text-center mb-16">
+                    <span
+                        class="mb-3 inline-block rounded-full bg-emerald-100 px-4 py-1.5 text-sm font-semibold text-emerald-800">📚
+                        Continue Reading</span>
+                    <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Related Blogs</h2>
+                    <p class="mt-4 text-lg text-slate-600">
+                        Explore more smart farming technologies and precision agriculture guides to improve
+                        productivity, reduce resource wastage, and modernize agricultural practices.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+                    <!-- Smart Irrigation -->
+                    <article
+                        class="group rounded-2xl bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60 overflow-hidden flex flex-col">
+                        <img src="../assets/blogs/smart-irrigation.jpg" alt="Smart Irrigation"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 mb-2">Smart
+                                Farming</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">Smart Irrigation</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                                Discover how automated irrigation systems use sensors and weather data to deliver the
+                                right amount of water at the right time.
+                            </p>
+                            <a href="smart-irrigation.html"
+                                class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 transition-colors hover:text-emerald-700">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- AI in Agriculture -->
+                    <article
+                        class="group rounded-2xl bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60 overflow-hidden flex flex-col">
+                        <img src="../assets/blogs/ai-agriculture.jpg" alt="AI in Agriculture"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span
+                                class="text-xs font-semibold uppercase tracking-wider text-emerald-600 mb-2">Artificial
+                                Intelligence</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">AI in Agriculture</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                                Learn how artificial intelligence helps farmers detect crop diseases, predict yields,
+                                and improve farm management through data-driven insights.
+                            </p>
+                            <a href="ai-agriculture.html"
+                                class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 transition-colors hover:text-emerald-700">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Drone Technology -->
+                    <article
+                        class="group rounded-2xl bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl border border-slate-200/60 overflow-hidden flex flex-col">
+                        <img src="../assets/blogs/drone-technology.jpg" alt="Agricultural Drones"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6 flex flex-col flex-grow">
+                            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-600 mb-2">Smart
+                                Technology</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-2">Agricultural Drone Technology</h3>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-grow">
+                                Explore how drones are used for crop monitoring, field mapping, pesticide spraying, and
+                                precision farming.
+                            </p>
+                            <a href="drone-technology.html"
+                                class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-600 transition-colors hover:text-emerald-700">
+                                Read More <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 pt-16 pb-12 border-t border-slate-800">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5 pb-12 border-b border-slate-800">
+
+                <!-- About -->
+                <div class="lg:col-span-1 space-y-4">
+                    <div class="flex items-center gap-2 text-xl font-bold text-emerald-500">
+                        <i class="fa-solid fa-seedling"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern
+                        agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-4">
+                    <h3 class="text-white font-semibold text-base">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="../index.html" class="transition hover:text-emerald-400">Home</a></li>
+                        <li><a href="../about.html" class="transition hover:text-emerald-400">About</a></li>
+                        <li><a href="../blog.html" class="transition hover:text-emerald-400">Blogs</a></li>
+                        <li><a href="../contact.html" class="transition hover:text-emerald-400">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="space-y-4">
+                    <h3 class="text-white font-semibold text-base">Resources</h3>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="../technology.html" class="transition hover:text-emerald-400">Technology</a></li>
+                        <li><a href="../categories.html" class="transition hover:text-emerald-400">Categories</a></li>
+                        <li><a href="../resources.html" class="transition hover:text-emerald-400">Guides</a></li>
+                        <li><a href="../faq.html" class="transition hover:text-emerald-400">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                        </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="space-y-4">
+                    <h3 class="text-white font-semibold text-base">Follow Us</h3>
+                    <div class="flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 text-white transition hover:bg-emerald-600">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 text-white transition hover:bg-emerald-600">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 text-white transition hover:bg-emerald-600">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 text-white transition hover:bg-emerald-600">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="pt-8 text-center text-sm">
+                <p>&copy; 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com"
+                        class="text-emerald-400 font-medium hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-40 hidden h-12 w-12 items-center justify-center rounded-full bg-emerald-600 text-white shadow-lg transition hover:bg-emerald-700">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

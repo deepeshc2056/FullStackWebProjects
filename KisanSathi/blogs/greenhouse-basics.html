@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Greenhouse Basics | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Learn the basics of greenhouse farming with KisanSathi. Discover greenhouse structures, benefits, components, working principles, and tips for growing healthy crops in a controlled environment.">
+    <meta name="keywords"
+        content="Greenhouse Basics, Greenhouse Farming, Protected Cultivation, Organic Farming, Smart Agriculture, Greenhouse, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-300">
+        <div class="text-emerald-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header
+        class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-2xl font-bold text-emerald-700 hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-8 font-medium text-slate-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <!-- Search -->
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <!-- Mobile Menu -->
+                <button
+                    class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Blog Hero -->
+        <section class="bg-emerald-900 text-white py-16 lg:py-24 relative overflow-hidden">
+            <div
+                class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]">
+            </div>
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 animate-fade-in">
+                <span
+                    class="inline-block bg-emerald-800/80 border border-emerald-700/50 text-emerald-200 text-xs font-semibold px-3 py-1 rounded-full mb-6">
+                    🏡 Protected Cultivation
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
+                    Greenhouse Basics: Growing Crops in a Controlled Environment
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 font-light">
+                    Discover the fundamentals of greenhouse farming and learn how controlled environments protect crops,
+                    improve yields, extend growing seasons, and support sustainable agriculture through modern farming
+                    techniques.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-emerald-200/80 font-medium">
+                    <span class="flex items-center gap-2"><i class="fa-regular fa-calendar"></i> July 2026</span>
+                    <span class="flex items-center gap-2"><i class="fa-regular fa-clock"></i> 9 Min Read</span>
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-house-chimney-window"></i> Protected
+                        Farming</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Blog Content & Layout -->
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+                    <!-- Blog Article Column -->
+                    <article class="lg:col-span-2 bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100">
+                        <!-- Featured Image -->
+                        <img src="../assets/images/blogs/greenhouse-basics.jpg"
+                            alt="Modern greenhouse farming with healthy crops"
+                            class="w-full h-auto rounded-xl object-cover mb-8 shadow-md">
+
+                        <!-- Introduction -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-6">What is Greenhouse Farming?</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Greenhouse farming is a method of growing crops inside a specially designed structure where
+                            environmental conditions such as temperature, humidity, light, and ventilation can be
+                            controlled. These structures allow farmers to produce healthy crops throughout the year
+                            while protecting plants from extreme weather conditions, pests, and diseases.
+                        </p>
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            Unlike traditional farming, greenhouse cultivation provides a controlled environment that
+                            helps improve crop quality, increase productivity, and reduce dependency on seasonal weather
+                            patterns.
+                        </p>
+
+                        <!-- How Greenhouse Works -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">How Does a Greenhouse Work?</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            A greenhouse works by trapping sunlight inside a transparent structure. The sunlight warms
+                            the interior space, creating a suitable environment for plant growth. Farmers can regulate
+                            temperature, moisture, and airflow using different greenhouse technologies.
+                        </p>
+
+                        <ul class="space-y-4 mb-8 text-slate-600">
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-sun text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Solar Energy:</strong> Transparent covers allow
+                                    sunlight to enter and provide heat for plants.</div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-temperature-arrow-up text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Temperature Control:</strong> Ventilation systems
+                                    and cooling methods maintain suitable temperatures.</div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-droplet text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Humidity Management:</strong> Irrigation and
+                                    ventilation help maintain proper moisture levels.</div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-shield-halved text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Protection:</strong> The structure protects crops
+                                    from heavy rainfall, frost, insects, and strong winds.</div>
+                            </li>
+                        </ul>
+
+                        <!-- Types of Greenhouses -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">Types of Greenhouses</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Different greenhouse designs are used according to climate, crop type, and farming
+                            requirements.
+                        </p>
+                        <ul class="space-y-4 mb-8 text-slate-600">
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-house-chimney text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Polyhouse:</strong> A greenhouse covered with
+                                    polyethylene sheets, commonly used for vegetable production.</div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-window-maximize text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Glass Greenhouse:</strong> A durable structure using
+                                    glass panels that provide maximum sunlight.</div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-border-all text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Net House:</strong> A protected structure using
+                                    insect-proof nets to reduce pest attacks.</div>
+                            </li>
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                <i class="fa-solid fa-archway text-emerald-600 mt-1"></i>
+                                <div><strong class="text-slate-900">Low Tunnel Greenhouse:</strong> A simple and
+                                    affordable option suitable for small farmers.</div>
+                            </li>
+                        </ul>
+
+                        <!-- Suitable Crops -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">Crops Suitable for Greenhouse Farming
+                        </h2>
+                        <p class="text-slate-600 leading-relaxed mb-4">
+                            Greenhouses are suitable for various vegetables, fruits, and flowers. Popular greenhouse
+                            crops include:
+                        </p>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">
+                            <div
+                                class="bg-emerald-50/50 border border-emerald-100/80 rounded-xl p-3 text-center text-slate-700 font-medium text-sm">
+                                🍅 Tomatoes</div>
+                            <div
+                                class="bg-emerald-50/50 border border-emerald-100/80 rounded-xl p-3 text-center text-slate-700 font-medium text-sm">
+                                🥒 Cucumber</div>
+                            <div
+                                class="bg-emerald-50/50 border border-emerald-100/80 rounded-xl p-3 text-center text-slate-700 font-medium text-sm">
+                                🫑 Capsicum</div>
+                            <div
+                                class="bg-emerald-50/50 border border-emerald-100/80 rounded-xl p-3 text-center text-slate-700 font-medium text-sm">
+                                🥗 Lettuce</div>
+                            <div
+                                class="bg-emerald-50/50 border border-emerald-100/80 rounded-xl p-3 text-center text-slate-700 font-medium text-sm">
+                                🍓 Strawberries</div>
+                            <div
+                                class="bg-emerald-50/50 border border-emerald-100/80 rounded-xl p-3 text-center text-slate-700 font-medium text-sm">
+                                🌸 Ornamental Plants</div>
+                        </div>
+
+                        <!-- Greenhouse in Nepal -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">Greenhouse Farming in Nepal</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            In Nepal, greenhouse farming is becoming popular among farmers because of changing climate
+                            conditions and increasing demand for fresh vegetables. Small-scale polyhouses are widely
+                            used in hilly and Terai regions for vegetable production.
+                        </p>
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            With proper planning, even unused land can be transformed into a productive greenhouse farm
+                            using organic methods, compost, rainwater harvesting, and sustainable farming practices.
+                        </p>
+
+                        <!-- Tips for Successful Greenhouse Farming -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">Tips for Successful Greenhouse Farming
+                        </h2>
+                        <ol
+                            class="space-y-3 mb-8 text-slate-600 list-decimal list-inside bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <li class="pl-2">Select a location with sufficient sunlight.</li>
+                            <li class="pl-2">Maintain proper ventilation and temperature.</li>
+                            <li class="pl-2">Use healthy organic soil and compost.</li>
+                            <li class="pl-2">Install efficient irrigation systems.</li>
+                            <li class="pl-2">Regularly monitor pests and plant diseases.</li>
+                        </ol>
+
+                        <!-- Conclusion -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">Conclusion</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Greenhouse farming is an effective approach to modern agriculture that combines technology
+                            with sustainable farming practices. It helps farmers increase production, protect crops, and
+                            use resources efficiently.
+                        </p>
+                        <p class="text-slate-600 leading-relaxed">
+                            By adopting greenhouse techniques, unused lands can become productive agricultural spaces
+                            while supporting environmentally friendly farming.
+                        </p>
+                    </article>
+
+                    <!-- Sidebar -->
+                    <aside class="space-y-8">
+                        <!-- Quick Facts -->
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Quick Facts
+                            </h3>
+                            <ul class="space-y-3 text-sm text-slate-600">
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-check text-emerald-600 w-5"></i> Difficulty: Moderate</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-clock text-emerald-600 w-5"></i> Setup: Year-Round</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-leaf text-emerald-600 w-5"></i> Farming Type: Protected</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-house-chimney-window text-emerald-600 w-5"></i> High
+                                    Efficiency</li>
+                            </ul>
+                        </div>
+
+                        <!-- Related Articles / Topics -->
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Related
+                                Articles</h3>
+                            <div class="space-y-4">
+                                <a href="soil-health.html" class="block group">
+                                    <h4
+                                        class="text-sm font-semibold text-slate-800 group-hover:text-emerald-600 transition-colors">
+                                        Soil Health Management</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Learn how to maintain nutrient-rich soil...
+                                    </p>
+                                </a>
+                                <a href="organic-fertilizer.html" class="block group">
+                                    <h4
+                                        class="text-sm font-semibold text-slate-800 group-hover:text-emerald-600 transition-colors">
+                                        Organic Fertilizers</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Discover natural ways to boost crop yields...
+                                    </p>
+                                </a>
+                                <a href="rainwater-harvesting.html" class="block group">
+                                    <h4
+                                        class="text-sm font-semibold text-slate-800 group-hover:text-emerald-600 transition-colors">
+                                        Rainwater Harvesting</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Smart water conservation for modern farms...
+                                    </p>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Tags -->
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Tags</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Greenhouse</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Polyhouse</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Smart
+                                    Ag</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Protected
+                                    Farming</a>
+                            </div>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits of Greenhouse Farming Section -->
+        <section class="py-16 bg-white border-y border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span
+                        class="inline-block bg-emerald-50 text-emerald-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">🌱
+                        Key Advantages</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Benefits of Greenhouse Farming</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">Explore how modern greenhouse structures maximize
+                        resource efficiency and deliver high-yield organic crops year-round.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Card 1 -->
+                    <div
+                        class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Higher Production</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Controlled conditions allow plants to grow
+                            faster and produce better yields.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div
+                        class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-cloud-sun"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Weather Protection</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Crops remain protected from unpredictable
+                            climate conditions.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div
+                        class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Year-Round Farming</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Farmers can grow crops beyond traditional
+                            growing seasons.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div
+                        class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Water Efficiency</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Drip irrigation and smart systems reduce water
+                            consumption.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern
+                        agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a>
+                        </li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a>
+                        </li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                        </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank"
+                        rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

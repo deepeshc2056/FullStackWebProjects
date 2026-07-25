@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Basic Meta -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>About Us | KisanSathi - Smart Organic Farming</title>
+    <meta name="description" content="Learn about KisanSathi's mission to promote smart organic farming, sustainable agriculture, and modern farming techniques in Nepal.">
+    <meta name="keywords" content="About KisanSathi, Organic Farming Mission, Sustainable Agriculture Nepal, Smart Farming">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/logos/favicon.png" type="image/png">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-300">
+        <div class="loader text-emerald-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="index.html" class="flex items-center gap-2 text-emerald-700 font-bold text-2xl tracking-tight">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="navbar hidden lg:block">
+                <ul class="nav-links flex items-center gap-8 font-medium text-gray-600">
+                    <li><a href="index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="about.html" class="active text-emerald-600 font-semibold relative after:absolute after:bottom-[-4px] after:left-0 after:w-full after:h-0.5 after:bg-emerald-600">About</a></li>
+                    <li><a href="blog.html" class="hover:text-emerald-600 transition-colors">Blog</a></li>
+                    <li><a href="categories.html" class="hover:text-emerald-600 transition-colors">Categories</a></li>
+                    <li><a href="technology.html" class="hover:text-emerald-600 transition-colors">Technology</a></li>
+                    <li><a href="resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions flex items-center gap-3">
+                <button class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button class="icon-btn menu-btn lg:hidden w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer" aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- About Hero Section -->
+        <section class="hero py-16 lg:py-24 bg-gradient-to-b from-emerald-50/50 to-white overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="hero-content grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+                    <!-- Hero Text -->
+                    <div class="hero-text fade-left space-y-6">
+                        <span class="hero-badge inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">🌱 About Us</span>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight leading-tight">Empowering Farmers with Smart & Organic Solutions</h1>
+                        <p class="text-lg text-gray-600 leading-relaxed">KisanSathi is dedicated to bridging traditional farming wisdom with modern smart agriculture practices for a sustainable future.</p>
+                        <div class="hero-buttons flex flex-wrap gap-4 pt-2">
+                            <a href="contact.html" class="btn btn-primary px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-medium shadow-lg shadow-emerald-600/20 transition-all">Get in Touch</a>
+                            <a href="blog.html" class="btn btn-secondary px-6 py-3.5 rounded-xl bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 font-medium shadow-sm transition-all">Explore Blogs</a>
+                        </div>
+                    </div>
+
+                    <!-- Hero Image -->
+                    <div class="hero-image fade-right relative">
+                        <img src="assets/images/about/about-hero.png" alt="About KisanSathi" class="w-full h-auto rounded-3xl shadow-xl object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision -->
+        <section class="mission-vision py-16 lg:py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Mission -->
+                    <div class="bg-gray-50 p-8 sm:p-10 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Our Mission</h3>
+                        <p class="text-gray-600 leading-relaxed">To provide accessible, practical knowledge on organic farming and smart agricultural technologies to every farmer, helping them increase yields sustainably while preserving soil health.</p>
+                    </div>
+                    <!-- Vision -->
+                    <div class="bg-gray-50 p-8 sm:p-10 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900">Our Vision</h3>
+                        <p class="text-gray-600 leading-relaxed">To build a digitally empowered and chemically-free agricultural ecosystem where farmers thrive through innovative, eco-friendly farming practices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Values -->
+        <section class="core-values py-16 lg:py-24 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="section-header text-center max-w-2xl mx-auto mb-16 space-y-3">
+                    <span class="section-tag inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-medium text-sm">💡 Our Principles</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Core Values</h2>
+                    <p class="text-gray-600">The principles that drive our commitment to agriculture.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Value 1 -->
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Sustainability</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Protecting natural resources and soil ecology for future generations through chemical-free farming.</p>
+                    </div>
+                    <!-- Value 2 -->
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Innovation</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Integrating smart technology and modern techniques to solve everyday agricultural challenges.</p>
+                    </div>
+                    
+                    <!-- Value 3 -->
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Community</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Building a supportive network of farmers, learners, and agricultural experts to share knowledge.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="technology.html" class="hover:text-emerald-400 transition-colors">Technology</a></li>
+                        <li><a href="categories.html" class="hover:text-emerald-400 transition-colors">Categories</a></li>
+                        <li><a href="resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i>info@kisansathi.com</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i>+977 9809129722</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="istatech.com" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top" class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

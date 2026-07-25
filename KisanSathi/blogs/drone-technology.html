@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <!-- Character Encoding & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Precision Agriculture: The Rise of Drone Technology in Farming | KisanSathi</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Explore how agricultural drones, multispectral imaging, and precision spraying are transforming modern crop management and increasing farm efficiency.">
+    <meta name="keywords"
+        content="Agricultural Drones, Drone Technology, Precision Farming, Crop Scouting, NDVI Imaging, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/images/logos/favicon.png" type="image/png" rel="noopener">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-300">
+        <div class="text-emerald-600 text-4xl animate-bounce">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Search Overlay / Expanded Bar Component -->
+    <div id="searchContainer" class="fixed inset-x-0 top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-lg transform -translate-y-full transition-transform duration-300 ease-in-out">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <form action="../search-results.html" method="GET" class="relative flex items-center">
+                <span class="absolute left-4 text-slate-400 text-lg">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+                <input type="text" id="searchInput" name="q" placeholder="Search blogs, guides, categories..."
+                    class="w-full bg-slate-100 text-slate-800 placeholder-slate-400 text-base sm:text-lg pl-12 pr-14 py-3.5 rounded-xl border border-transparent focus:border-emerald-500 focus:bg-white focus:outline-none transition-all shadow-inner">
+                <button type="button" id="closeSearchBtn"
+                    class="absolute right-3 w-10 h-10 rounded-lg bg-slate-200 hover:bg-red-50 hover:text-red-500 text-slate-600 flex items-center justify-center transition-colors cursor-pointer"
+                    aria-label="Close Search">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Header & Sticky Navigation -->
+    <header
+        class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-2xl font-bold text-emerald-700 hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="hidden lg:block">
+                <ul class="flex items-center gap-8 font-medium text-slate-600">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+                <button id="mobileMenuBtn"
+                    class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all cursor-pointer"
+                    aria-label="Open Navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-100 px-6 py-4 shadow-lg transition-all">
+            <ul class="flex flex-col gap-4 font-medium text-slate-600">
+                <li><a href="../index.html" class="block hover:text-emerald-600 transition-colors">Home</a></li>
+                <li><a href="../about.html" class="block hover:text-emerald-600 transition-colors">About</a></li>
+                <li><a href="../blog.html" class="block text-emerald-600 font-semibold transition-colors">Blog</a></li>
+                <li><a href="../categories.html" class="block hover:text-emerald-600 transition-colors">Categories</a></li>
+                <li><a href="../technology.html" class="block hover:text-emerald-600 transition-colors">Technology</a></li>
+                <li><a href="../resources.html" class="block hover:text-emerald-600 transition-colors">Resources</a></li>
+                <li><a href="../faq.html" class="block hover:text-emerald-600 transition-colors">FAQ</a></li>
+                <li><a href="../contact.html" class="block hover:text-emerald-600 transition-colors">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Blog Hero Section -->
+        <section class="bg-emerald-900 text-white py-16 lg:py-24 relative overflow-hidden">
+            <div
+                class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]">
+            </div>
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <span
+                    class="inline-block bg-emerald-800/80 border border-emerald-700/50 text-emerald-200 text-xs font-semibold px-3 py-1 rounded-full mb-6 animate-pulse">
+                    🛸 Aerial Agriculture Tech
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
+                    Precision Agriculture: The Rise of Drone Technology in Modern Farming
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 font-light">
+                    Discover how unmanned aerial vehicles (UAVs) equipped with multispectral sensors and variable-rate sprayers are revolutionizing crop scouting, resource management, and harvest yields.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-emerald-200/80 font-medium">
+                    <span class="flex items-center gap-2"><i class="fa-regular fa-calendar"></i> July 2026</span>
+                    <span class="flex items-center gap-2"><i class="fa-regular fa-clock"></i> 10 Min Read</span>
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-folder-open"></i> Agri-Technology</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content & Sidebar Layout -->
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+                    <!-- Main Article Column (Expanded with detailed content) -->
+                    <article class="lg:col-span-2 bg-white rounded-2xl p-6 sm:p-10 shadow-sm border border-slate-100">
+                        <!-- Featured Image -->
+                        <img src="../assets/blogs/drone-technology.jpg" alt="Agricultural Drone Technology"
+                            class="w-full h-auto rounded-xl object-cover mb-8 shadow-md transition-transform duration-500 hover:scale-[1.01]">
+
+                        <!-- Introduction -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-6">Looking at Fields From a New Perspective</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            For generations, assessing large farm acreage meant walking boundary lines or relying on ground-level observations where early pest infestations and water stress often went unnoticed until damage became severe. Today, agricultural drones (UAVs) provide an eye-in-the-sky perspective that changes everything. By capturing high-resolution multispectral imagery, drones empower growers to detect micro-variations in crop vigor long before problems are visible to the naked eye.
+                        </p>
+                        <p class="text-slate-600 leading-relaxed mb-8">
+                            From automated crop spraying to 3D topographical mapping, unmanned aerial systems have transitioned from futuristic novelties into essential operational tools for modern farms.
+                        </p>
+
+                        <!-- Step-by-Step Guide -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-6 mt-8">Key Applications of Agricultural Drones</h2>
+                        
+                        <div class="space-y-6 mb-8">
+                            <!-- Phase 1 -->
+                            <div class="flex items-start gap-4 p-4 bg-slate-50 border border-slate-100 rounded-xl">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center shrink-0">1</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-base mb-1">Multispectral Imaging & NDVI Scouting</h3>
+                                    <p class="text-slate-600 text-sm leading-relaxed">Drones equipped with near-infrared sensors generate NDVI maps, revealing plant health levels based on light reflection. This allows targeted intervention for struggling crop zones rather than blanket treatments.</p>
+                                </div>
+                            </div>
+                            <!-- Phase 2 -->
+                            <div class="flex items-start gap-4 p-4 bg-slate-50 border border-slate-100 rounded-xl">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center shrink-0">2</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-base mb-1">Precision Variable-Rate Spraying</h3>
+                                    <p class="text-slate-600 text-sm leading-relaxed">Agricultural spray drones deliver liquid fertilizers, pesticides, and fungicides with pinpoint accuracy. Downwash airflow from rotor blades pushes droplets deep into crop canopies while minimizing chemical drift.</p>
+                                </div>
+                            </div>
+                            <!-- Phase 3 -->
+                            <div class="flex items-start gap-4 p-4 bg-slate-50 border border-slate-100 rounded-xl">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center shrink-0">3</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-base mb-1">Automated Waypoint Mapping & Topography</h3>
+                                    <p class="text-slate-600 text-sm leading-relaxed">Using pre-programmed GPS flight paths, drones survey uneven terrain to create detailed 3D elevation models, helping engineers plan optimal irrigation channels and drainage ditches.</p>
+                                </div>
+                            </div>
+                            <!-- Phase 4 -->
+                            <div class="flex items-start gap-4 p-4 bg-slate-50 border border-slate-100 rounded-xl">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center shrink-0">4</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 text-base mb-1">Livestock Tracking & Pasture Management</h3>
+                                    <p class="text-slate-600 text-sm leading-relaxed">Thermal-imaging drones scan sprawling pastures to locate cattle during nighttime hours, check herd health, and inspect perimeter fences for breaches without burning precious vehicle fuel.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Expanded Detailed Section -->
+                        <h2 class="text-2xl font-bold text-slate-900 mb-4 mt-8">Why Drones Outperform Traditional Methods</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            Adopting unmanned aerial technology delivers distinct operational advantages over manual ground scouting and manned aircraft:
+                        </p>
+                        <ul class="list-disc list-inside space-y-2 text-slate-600 mb-8 ml-2">
+                            <li><strong class="text-slate-900">Speed and Coverage:</strong> A drone can survey hundreds of acres in under an hour, providing rapid insights.</li>
+                            <li><strong class="text-slate-900">Zero Soil Compaction:</strong> Aerial application eliminates heavy tractor weight, preserving fragile subsurface soil structure.</li>
+                            <li><strong class="text-slate-900">Cost-Effective Inspections:</strong> Significantly cheaper to operate than chartering manned crop-dusting airplanes or helicopters.</li>
+                            <li><strong class="text-slate-900">Post-Disaster Claims:</strong> Quick aerial surveys following severe weather provide instant documentation for agricultural insurance adjusters.</li>
+                        </ul>
+
+                        <!-- Actionable Tips Card -->
+                        <div class="bg-emerald-50/60 border border-emerald-100 rounded-2xl p-6 my-8">
+                            <h3 class="text-lg font-bold text-emerald-900 mb-4 flex items-center gap-2">
+                                🛸 Pro-Tips for Successful Agricultural Drone Operations
+                            </h3>
+                            <ul class="space-y-3 text-slate-700 text-sm">
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Always check local aviation authority regulations and obtain commercial drone pilot certification before flying over public boundaries.</li>
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Monitor wind speeds closely; spraying drones should not be operated in winds exceeding 15 km/h to prevent spray drift.</li>
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Keep a dedicated portable charging station in your field vehicle to maintain workflow efficiency during all-day mapping sessions.</li>
+                                <li class="flex items-start gap-2"><i
+                                        class="fa-solid fa-check text-emerald-600 mt-1"></i> Calibrate multispectral cameras using radiometric calibration panels before every major flight to ensure accurate NDVI readings.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Sidebar Column -->
+                    <aside class="space-y-8">
+                        <!-- Quick Facts Widget -->
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Quick Facts
+                            </h3>
+                            <ul class="space-y-3 text-sm text-slate-600">
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-plane text-emerald-600 w-5"></i> Avg Flight Time: 25-45 mins</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-weight-hanging text-emerald-600 w-5"></i> Payload: 10L - 40L tanks</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-camera text-emerald-600 w-5"></i> Sensor: Multispectral / NDVI</li>
+                                <li class="flex items-center gap-3"><i
+                                        class="fa-solid fa-bolt text-emerald-600 w-5"></i> Efficiency: 50+ Acres/Hour</li>
+                            </ul>
+                        </div>
+
+                        <!-- Featured Resource Callout -->
+                        <div class="bg-emerald-900 text-white rounded-2xl p-6 shadow-sm relative overflow-hidden">
+                            <div class="absolute -right-6 -bottom-6 text-emerald-800/40 text-8xl pointer-events-none">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+                            <span class="bg-emerald-800 text-emerald-200 text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider">Free Guide</span>
+                            <h3 class="text-lg font-bold mt-3 mb-2">Commercial Drone Pilot Safety Checklist</h3>
+                            <p class="text-slate-300 text-xs leading-relaxed mb-4">Essential pre-flight protocols, battery maintenance guidelines, and regulatory compliance tips for farm operators.</p>
+                            <a href="../resources.html" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold px-4 py-2 rounded-xl transition-colors">
+                                Download Guide <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <!-- Tags Widget -->
+                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                            <h3 class="text-lg font-bold text-slate-900 mb-4 pb-2 border-b border-slate-100">Tags</h3>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Agricultural Drones</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">NDVI Imaging</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Crop Scouting</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Precision Spraying</a>
+                                <a href="#"
+                                    class="bg-slate-100 hover:bg-emerald-600 hover:text-white transition-colors text-slate-600 text-xs px-3 py-1.5 rounded-lg font-medium">Agri-Tech</a>
+                            </div>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Strategies Section -->
+        <section class="py-16 bg-white border-y border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span
+                        class="inline-block bg-emerald-50 text-emerald-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">🛸
+                        Advanced Methodologies</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Core Drone Deployment Strategies</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">Implement these advanced aerial surveying and spraying methodologies to maximize operational output and reduce chemical waste.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Strategy 1 -->
+                    <div class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-satellite-dish"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">NDVI Multispectral Mapping</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Capture light absorption data across fields to create precise vigor indexes that pinpoint nitrogen deficiencies instantly.</p>
+                    </div>
+                    <!-- Strategy 2 -->
+                    <div class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-spray-can-sparkles"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Variable Rate Spraying</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Adjust liquid output dynamically mid-flight, delivering heavier doses to infected crop clusters and lighter doses to healthy areas.</p>
+                    </div>
+                    <!-- Strategy 3 -->
+                    <div class="bg-slate-50 hover:bg-emerald-50/40 transition-all border border-slate-100 rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-route"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Autonomous Waypoint Navigation</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">Program exact flight corridors with obstacle avoidance sensors enabled to ensure safe, repeatable autonomous missions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Blogs Section -->
+        <section class="py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span
+                        class="inline-block bg-emerald-50 text-emerald-600 text-xs font-semibold px-3 py-1 rounded-full mb-3">📚
+                        Continue Reading</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">Related Agricultural Guides</h2>
+                    <p class="text-slate-600 text-sm sm:text-base">Explore more articles to maximize your farm layout and organic yields.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Related Blog 1 -->
+                    <article
+                        class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <img src="../assets/images/blogs/crop-rotation.jpg" alt="Crop Rotation Guide"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-emerald-600 text-xs font-semibold uppercase tracking-wider">Soil Management</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2 mb-3">Crop Rotation Masterclass</h3>
+                            <p class="text-slate-600 text-sm mb-4">Learn how alternating plant families protects soil health and disrupts pest cycles.</p>
+                            <a href="crop-rotation.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all">
+                                Read More <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <!-- Related Blog 2 -->
+                    <article
+                        class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <img src="../assets/images/blogs/organic-fertilizer.jpg" alt="Organic Fertilizer"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-emerald-600 text-xs font-semibold uppercase tracking-wider">Organic Farming</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2 mb-3">Organic Fertilizer Guide</h3>
+                            <p class="text-slate-600 text-sm mb-4">Discover how natural nutrient sources improve structure and foster long-term yields.</p>
+                            <a href="organic-fertilizer.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all">
+                                Read More <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                    <!-- Related Blog 3 -->
+                    <article
+                        class="bg-white border border-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <img src="../assets/images/blogs/soil-health.jpg" alt="Soil Health"
+                            class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-emerald-600 text-xs font-semibold uppercase tracking-wider">Soil Health</span>
+                            <h3 class="text-lg font-bold text-slate-900 mt-2 mb-3">Soil Health Basics</h3>
+                            <p class="text-slate-600 text-sm mb-4">Understand the underlying biological foundations required for sustainable farming.</p>
+                            <a href="soil-health.html"
+                                class="inline-flex items-center gap-2 text-emerald-600 font-semibold text-sm hover:gap-3 transition-all">
+                                Read More <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="newsletter"></div>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a></li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a></li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a>
+                        </li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank"
+                        rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer opacity-0 pointer-events-none">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Interactions -->
+    <script>
+        // Preloader Logic
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                preloader.style.opacity = '0';
+                setTimeout(() => preloader.style.display = 'none', 300);
+            }
+        });
+
+        // Mobile Navigation Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Search Overlay Toggle
+        const searchContainer = document.getElementById('searchContainer');
+        const searchInput = document.getElementById('searchInput');
+        document.querySelectorAll('.search-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                searchContainer?.classList.remove('-translate-y-full');
+                setTimeout(() => searchInput?.focus(), 150);
+            });
+        });
+        document.getElementById('closeSearchBtn')?.addEventListener('click', () => {
+            searchContainer?.classList.add('-translate-y-full');
+            if (searchInput) searchInput.value = '';
+        });
+
+        // Scroll-to-Top Visibility & Action
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+            } else {
+                scrollTopBtn.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

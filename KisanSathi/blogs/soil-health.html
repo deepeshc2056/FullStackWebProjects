@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Soil Health | KisanSathi</title>
+
+    <!-- SEO Meta -->
+    <meta name="description"
+        content="Learn soil health with KisanSathi. Discover how healthy soil transforms organic practices and nutrients into high-yield harvests for sustainable organic farming.">
+    <meta name="keywords"
+        content="Soil Health, Organic Farming, Earthworms, Compost, Soil Testing, Sustainable Agriculture, KisanSathi">
+    <meta name="author" content="Deepesh Chaudhary">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#16a34a',
+                        darkGreen: '#14532d',
+                        lightBg: '#f0fdf4',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="font-poppins bg-gray-50 text-gray-800 antialiased selection:bg-green-500 selection:text-white">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-50 flex items-center justify-center bg-white transition-opacity duration-500">
+        <div class="animate-bounce text-primary text-5xl">
+            <i class="fa-solid fa-seedling"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-xs transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+
+            <!-- Logo -->
+            <div class="flex items-center gap-2">
+                <a href="../index.html"
+                    class="flex items-center gap-2 text-emerald-600 font-bold text-xl tracking-tight hover:opacity-95 transition-opacity">
+                    <i class="fa-solid fa-seedling text-2xl"></i>
+                    <span>KisanSathi</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <ul class="flex items-center gap-6 font-medium text-slate-600 text-sm">
+                    <li><a href="../index.html" class="hover:text-emerald-600 transition-colors">Home</a></li>
+                    <li><a href="../about.html" class="hover:text-emerald-600 transition-colors">About</a></li>
+                    <li><a href="../blog.html" class="text-emerald-600 font-semibold">Blog</a></li>
+                    <li><a href="../categories.html" class="hover:text-emerald-600 transition-colors">Categories</a>
+                    </li>
+                    <li><a href="../technology.html" class="hover:text-emerald-600 transition-colors">Technology</a>
+                    </li>
+                    <li><a href="../resources.html" class="hover:text-emerald-600 transition-colors">Resources</a></li>
+                    <li><a href="../faq.html" class="hover:text-emerald-600 transition-colors">FAQ</a></li>
+                    <li><a href="../contact.html" class="hover:text-emerald-600 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="flex items-center gap-3">
+                <!-- Search -->
+                <button
+                    class="icon-btn search-btn w-10 h-10 rounded-full bg-gray-100 hover:bg-emerald-50 hover:text-emerald-600 flex items-center justify-center text-gray-600 transition-colors cursor-pointer"
+                    aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <div id="searchResults"
+                    class="absolute right-0 mt-2 w-72 bg-white rounded-xl shadow-xl hidden border border-slate-100 p-3">
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <button
+                class="lg:hidden w-10 h-10 rounded-full bg-slate-100 hover:bg-emerald-50 text-slate-600 hover:text-emerald-600 flex items-center justify-center transition-colors cursor-pointer"
+                aria-label="Open Navigation">
+                <i class="fa-solid fa-bars text-sm"></i>
+            </button>
+        </div>
+        </div>
+    </header>
+
+    <main class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-16">
+
+        <!-- Blog Hero Section -->
+        <section
+            class="bg-gradient-to-r from-green-800 to-green-600 rounded-3xl p-8 sm:p-12 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-8 transform transition hover:scale-[1.01] duration-500">
+            <div class="space-y-4 max-w-2xl">
+                <!-- Blog Badge -->
+                <span
+                    class="bg-green-500/30 text-green-100 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider inline-block">
+                    🌱 Soil Management
+                </span>
+
+                <!-- Blog Title -->
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                    Soil Health: The Foundation of Sustainable Farming
+                </h1>
+
+                <!-- Description -->
+                <p class="text-green-100 text-base sm:text-lg leading-relaxed">
+                    Healthy soil is the backbone of successful agriculture. Learn how soil
+                    health influences crop productivity, water retention, biodiversity,
+                    and long-term sustainability through proper management practices.
+                </p>
+
+                <!-- Blog Meta -->
+                <div class="flex flex-wrap items-center gap-6 pt-2 text-sm text-green-200">
+                    <span>
+                        <i class="fa-regular fa-calendar mr-1"></i>July 2026
+                    </span>
+                    <span>
+                        <i class="fa-regular fa-clock mr-1"></i>10 min read
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-seedling mr-1"></i>Soil Health
+                    </span>
+                </div>
+            </div>
+            <div class="w-full md:w-1/3 flex justify-center">
+                <div
+                    class="bg-white/10 p-6 rounded-2xl backdrop-blur-md border border-white/20 text-center space-y-3 w-full">
+                    <i class="fa-solid fa-flask text-4xl text-green-300 animate-pulse"></i>
+                    <h3 class="text-xl font-bold">Soil Vitality</h3>
+                    <p class="text-xs text-green-100">Preserve agricultural ecosystems with balanced nutrients and
+                        active organic matter.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Image & Introduction -->
+        <section class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100 space-y-8">
+
+            <!-- Featured Image -->
+            <div class="rounded-2xl overflow-hidden shadow-md max-h-[450px]">
+                <img src="../assets/images/blogs/soil-health.jpg" alt="Healthy fertile soil supporting organic farming"
+                    class="w-full h-full object-cover transform hover:scale-105 transition duration-500">
+            </div>
+
+            <!-- Introduction -->
+            <div class="space-y-4 text-gray-600 leading-relaxed">
+                <h2 class="text-2xl sm:text-3xl font-bold text-gray-900">Introduction to Soil Health</h2>
+
+                <p>
+                    Soil health refers to the ability of soil to function as a living ecosystem
+                    that supports plants, animals, and microorganisms. Healthy soil provides
+                    essential nutrients, stores water efficiently, and creates an ideal
+                    environment for strong root development.
+                </p>
+
+                <p>
+                    In organic farming, maintaining healthy soil is one of the most important
+                    practices because it naturally improves crop growth while reducing the need
+                    for chemical fertilizers. Soil rich in organic matter produces healthier
+                    plants, increases biodiversity, and contributes to sustainable agriculture.
+                </p>
+
+                <blockquote
+                    class="border-l-4 border-primary bg-green-50/60 p-6 rounded-r-2xl italic font-medium text-gray-800 my-6 shadow-sm">
+                    "Healthy soil is the foundation of healthy plants, healthy food, and a
+                    healthy environment."
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Why Soil Health Matters -->
+        <section class="space-y-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span
+                    class="bg-green-100 text-primary text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider inline-block">🌿
+                    Importance</span>
+                <h2 class="text-3xl font-bold text-gray-900">Why Soil Health Matters</h2>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Healthy soil is the backbone of sustainable agriculture. It supports plant
+                    growth, conserves natural resources, and ensures long-term productivity for
+                    farmers while protecting the environment.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Card 1 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Supports Healthy Plant Growth</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Fertile soil supplies essential nutrients, oxygen, and moisture that help
+                        plants develop strong roots, healthy leaves, and higher-quality crops.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Improves Water Retention</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Soil rich in organic matter absorbs and stores water efficiently,
+                        reducing irrigation needs and helping crops survive dry periods.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-bug"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Enhances Biodiversity</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Healthy soil contains beneficial bacteria, fungi, earthworms, and insects
+                        that naturally recycle nutrients and improve soil structure.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Reduces Chemical Dependency</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Nutrient-rich soil reduces the need for synthetic fertilizers and
+                        pesticides, supporting environmentally friendly farming practices.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Increases Crop Productivity</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Healthy soil promotes vigorous plant growth, resulting in higher yields,
+                        better-quality produce, and increased farm profitability.
+                    </p>
+                </div>
+
+                <!-- Card 6 -->
+                <div
+                    class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-all duration-300 space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-earth-asia"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Protects the Environment</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Healthy soils reduce erosion, store carbon, improve water quality, and
+                        contribute to climate-resilient agriculture for future generations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Components of Healthy Soil -->
+        <section class="space-y-12 bg-white rounded-3xl p-8 sm:p-12 shadow-sm border border-gray-100">
+
+            <!-- Section Heading -->
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span
+                    class="bg-green-100 text-primary text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider inline-block">🌍
+                    Soil Composition</span>
+                <h2 class="text-3xl font-bold text-gray-900">Components of Healthy Soil</h2>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Healthy soil is made up of several essential components that work together
+                    to provide nutrients, support plant roots, and maintain a balanced ecosystem.
+                    Understanding these components helps farmers improve soil fertility and grow
+                    healthier crops naturally.
+                </p>
+            </div>
+
+            <!-- Soil Components Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Organic Matter -->
+                <div class="bg-green-50/50 p-6 rounded-2xl border border-green-100 space-y-3">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Organic Matter</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Organic matter consists of decomposed plant and animal materials.
+                        It improves soil fertility, increases water-holding capacity,
+                        and supplies nutrients essential for healthy plant growth.
+                    </p>
+                </div>
+
+                <!-- Minerals -->
+                <div class="bg-green-50/50 p-6 rounded-2xl border border-green-100 space-y-3">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-mountain"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Mineral Particles</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Sand, silt, and clay are the primary mineral particles in soil.
+                        Their proportions determine soil texture, drainage, aeration,
+                        and nutrient retention.
+                    </p>
+                </div>
+
+                <!-- Water -->
+                <div class="bg-green-50/50 p-6 rounded-2xl border border-green-100 space-y-3">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Water</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Soil water dissolves nutrients and transports them to plant roots.
+                        Maintaining proper moisture is essential for seed germination
+                        and crop development.
+                    </p>
+                </div>
+
+                <!-- Air -->
+                <div class="bg-green-50/50 p-6 rounded-2xl border border-green-100 space-y-3">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Soil Air</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Air spaces within soil provide oxygen for roots and beneficial
+                        microorganisms. Well-aerated soil promotes healthy root growth
+                        and biological activity.
+                    </p>
+                </div>
+
+                <!-- Microorganisms -->
+                <div class="bg-green-50/50 p-6 rounded-2xl border border-green-100 space-y-3">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-bacteria"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Microorganisms</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Bacteria, fungi, algae, and other microorganisms break down
+                        organic matter, recycle nutrients, and improve soil fertility
+                        through natural biological processes.
+                    </p>
+                </div>
+
+                <!-- Earthworms -->
+                <div class="bg-green-50/50 p-6 rounded-2xl border border-green-100 space-y-3">
+                    <div
+                        class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                        <i class="fa-solid fa-worm"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Earthworms</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Earthworms naturally loosen the soil, improve aeration,
+                        enhance drainage, and convert organic waste into nutrient-rich
+                        vermicompost that benefits plant growth.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Essential Nutrients -->
+            <div class="space-y-6 pt-6">
+                <h2 class="text-2xl font-bold text-gray-900">Essential Plant Nutrients</h2>
+
+                <p class="text-gray-600">
+                    Plants require both macronutrients and micronutrients to grow properly.
+                    These nutrients support root development, flowering, fruit production,
+                    disease resistance, and overall crop health.
+                </p>
+
+                <div class="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-green-800 text-white text-sm uppercase tracking-wider">
+                                <th class="p-4 font-semibold">Nutrient</th>
+                                <th class="p-4 font-semibold">Importance</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200 text-sm text-gray-700 bg-white">
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Nitrogen (N)</td>
+                                <td class="p-4">Promotes leafy growth and green color.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Phosphorus (P)</td>
+                                <td class="p-4">Supports root development and flowering.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Potassium (K)</td>
+                                <td class="p-4">Improves disease resistance and fruit quality.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Calcium (Ca)</td>
+                                <td class="p-4">Strengthens plant cell walls and root growth.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Magnesium (Mg)</td>
+                                <td class="p-4">Essential for chlorophyll production and photosynthesis.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Sulfur (S)</td>
+                                <td class="p-4">Supports protein formation and enzyme activity.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Soil Degradation & Prevention -->
+        <section class="space-y-12">
+
+            <!-- Section Heading -->
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span
+                    class="bg-amber-100 text-amber-800 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider inline-block">⚠️
+                    Soil Conservation</span>
+                <h2 class="text-3xl font-bold text-gray-900">Common Causes of Soil Degradation & Prevention</h2>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Soil degradation is the gradual decline in soil quality caused by natural
+                    processes and human activities. Poor soil management reduces fertility,
+                    lowers crop yields, and harms the environment. Fortunately, sustainable
+                    farming practices can prevent or reverse many of these problems.
+                </p>
+            </div>
+
+            <!-- Causes Grid -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-gray-900">Major Causes of Soil Degradation</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- Water Erosion -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Water Erosion</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Heavy rainfall washes away fertile topsoil, reducing nutrients
+                            and making the land less productive for farming.
+                        </p>
+                    </div>
+
+                    <!-- Wind Erosion -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-wind"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Wind Erosion</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Strong winds remove loose topsoil, especially in dry and
+                            uncovered fields, leading to poor soil fertility.
+                        </p>
+                    </div>
+
+                    <!-- Excessive Chemicals -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-flask"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Excessive Chemical Use</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Overusing chemical fertilizers and pesticides destroys beneficial
+                            microorganisms and gradually weakens soil health.
+                        </p>
+                    </div>
+
+                    <!-- Deforestation -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-tree"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Deforestation</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Cutting trees exposes soil to erosion, reduces organic matter,
+                            and disrupts the natural ecosystem.
+                        </p>
+                    </div>
+
+                    <!-- Overgrazing -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-cow"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Overgrazing</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Excessive grazing removes vegetation that protects the soil,
+                            making it vulnerable to erosion and compaction.
+                        </p>
+                    </div>
+
+                    <!-- Poor Irrigation -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-faucet-drip"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900">Poor Irrigation Practices</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Improper irrigation can cause waterlogging, salinity,
+                            and nutrient loss, reducing crop productivity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prevention -->
+            <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100 space-y-6">
+                <h2 class="text-2xl font-bold text-gray-900">How to Prevent Soil Degradation</h2>
+
+                <p class="text-gray-600">
+                    Sustainable soil management helps preserve fertility, protects natural
+                    resources, and supports long-term agricultural productivity. Farmers can
+                    adopt the following practices to maintain healthy soil.
+                </p>
+
+                <div class="overflow-x-auto rounded-2xl border border-gray-200 shadow-sm">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-primary text-white text-sm uppercase tracking-wider">
+                                <th class="p-4 font-semibold">Problem</th>
+                                <th class="p-4 font-semibold">Prevention Method</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200 text-sm text-gray-700 bg-white">
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Soil Erosion</td>
+                                <td class="p-4">Plant cover crops, contour farming, and terrace farming.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Loss of Fertility</td>
+                                <td class="p-4">Apply compost, manure, and organic fertilizers regularly.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Water Loss</td>
+                                <td class="p-4">Use mulching and efficient drip irrigation systems.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Chemical Damage</td>
+                                <td class="p-4">Reduce synthetic fertilizers and adopt organic farming.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Compacted Soil</td>
+                                <td class="p-4">Avoid heavy machinery and increase organic matter.</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-bold text-gray-900">Declining Biodiversity</td>
+                                <td class="p-4">Encourage beneficial microbes through compost and crop rotation.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Key Tips -->
+            <div class="bg-green-900 text-white rounded-3xl p-8 sm:p-10 shadow-lg space-y-6">
+                <h2 class="text-2xl font-bold text-white">Best Practices for Healthy Soil</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm sm:text-base text-green-100">
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>🌱</span> Add compost and organic matter every growing season.</div>
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>🌾</span> Rotate crops to maintain balanced soil nutrients.</div>
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>🍂</span> Cover exposed soil with mulch to reduce erosion.</div>
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>💧</span> Water crops efficiently to avoid waterlogging and nutrient loss.</div>
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>🪱</span> Encourage earthworms and beneficial microorganisms.</div>
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>🌳</span> Plant trees and grasses around farmland to reduce wind erosion.</div>
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>🚜</span> Minimize excessive tillage to preserve soil structure.</div>
+                    <div class="flex items-center gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <span>🧪</span> Test soil periodically to monitor nutrient levels and pH.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusion & Takeaways -->
+        <section class="space-y-12">
+
+            <!-- Conclusion -->
+            <div
+                class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100 space-y-4 text-gray-600 leading-relaxed">
+                <span
+                    class="bg-green-100 text-primary text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider inline-block">✅
+                    Conclusion</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-gray-900">Healthy Soil, Healthy Future</h2>
+                <p>
+                    Soil is one of the most valuable natural resources for agriculture. Healthy
+                    soil supports strong plant growth, improves water retention, increases
+                    biodiversity, and ensures sustainable food production. By protecting soil
+                    through organic farming practices, farmers can increase productivity while
+                    preserving the environment for future generations.
+                </p>
+
+                <p>
+                    Whether you are cultivating a small kitchen garden or managing a large farm,
+                    investing in soil health today will provide long-term benefits for crops,
+                    ecosystems, and communities. Sustainable soil management is not just a farming
+                    practice—it is the foundation of resilient agriculture.
+                </p>
+            </div>
+
+            <!-- Key Takeaways -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-gray-900">Key Takeaways</h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Healthy Soil</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Healthy soil provides nutrients, water, and oxygen that are essential
+                            for strong plant growth.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Organic Matter</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Compost and natural organic materials improve soil fertility and
+                            encourage beneficial microorganisms.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Crop Rotation</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Rotating crops helps maintain nutrient balance and naturally reduces
+                            pests and diseases.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-3">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md">
+                            <i class="fa-solid fa-shield-heart"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900">Soil Protection</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Mulching, cover crops, and reduced tillage help prevent erosion and
+                            conserve soil moisture.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Did You Know? -->
+            <div class="bg-gradient-to-r from-green-900 to-green-700 text-white p-8 rounded-3xl shadow-md space-y-3">
+                <h3 class="text-xl font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-lightbulb text-yellow-300 text-2xl"></i>
+                    Did You Know?
+                </h3>
+                <p class="text-green-100 text-sm sm:text-base leading-relaxed">
+                    A single teaspoon of healthy soil can contain billions of microorganisms
+                    that recycle nutrients, improve soil structure, and naturally support
+                    healthy plant growth.
+                </p>
+            </div>
+
+            <!-- Related Articles -->
+            <div class="space-y-6">
+                <h2 class="text-2xl font-bold text-gray-900">Related Articles</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <a href="compost-making.html"
+                        class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md hover:border-primary transition-all duration-300 space-y-3 group block">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-primary transition">Compost Making
+                        </h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Learn how kitchen and farm waste can be converted into nutrient-rich
+                            compost for organic farming.
+                        </p>
+                    </a>
+
+                    <a href="vermicompost.html"
+                        class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md hover:border-primary transition-all duration-300 space-y-3 group block">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition">
+                            <i class="fa-solid fa-worm"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-primary transition">Vermicomposting
+                        </h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Discover how earthworms produce high-quality organic fertilizer for
+                            healthier soil and crops.
+                        </p>
+                    </a>
+
+                    <a href="organic-fertilizer.html"
+                        class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md hover:border-primary transition-all duration-300 space-y-3 group block">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition">
+                            <i class="fa-solid fa-flask-vial"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-primary transition">Organic
+                            Fertilizers</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Explore different organic fertilizers that naturally improve soil
+                            fertility and plant nutrition.
+                        </p>
+                    </a>
+
+                    <a href="crop-rotation.html"
+                        class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md hover:border-primary transition-all duration-300 space-y-3 group block">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary text-white flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition">
+                            <i class="fa-solid fa-arrows-spin"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 group-hover:text-primary transition">Crop Rotation
+                        </h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Understand how rotating crops protects soil fertility and improves
+                            agricultural sustainability.
+                        </p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-gray-300 pt-16 pb-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="footer-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+
+                <!-- About -->
+                <div class="footer-about lg:col-span-1 space-y-4">
+                    <div class="footer-logo flex items-center gap-2 text-white font-bold text-2xl tracking-tight">
+                        <i class="fa-solid fa-seedling text-emerald-500"></i>
+                        <span>KisanSathi</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Promoting smart organic farming through simple guides, sustainable practices, and modern
+                        agricultural knowledge.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Quick Links</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../index.html" class="hover:text-emerald-400 transition-colors">Home</a></li>
+                        <li><a href="../about.html" class="hover:text-emerald-400 transition-colors">About</a></li>
+                        <li><a href="../blog.html" class="hover:text-emerald-400 transition-colors">Blogs</a></li>
+                        <li><a href="../contact.html" class="hover:text-emerald-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Resources</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="../technology.html" class="hover:text-emerald-400 transition-colors">Technology</a>
+                        </li>
+                        <li><a href="../categories.html" class="hover:text-emerald-400 transition-colors">Categories</a>
+                        </li>
+                        <li><a href="../resources.html" class="hover:text-emerald-400 transition-colors">Guides</a></li>
+                        <li><a href="../faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Contact</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-emerald-500"></i><a
+                                href="mailto:info@kisansathi.com">info@kisansathi.com</a></li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-emerald-500"></i><a
+                                href="tel:+9779809129722">+977 9809129722</a></li>
+                        <li class="flex items-center gap-3"><i
+                                class="fa-solid fa-location-dot text-emerald-500"></i>Kathmandu, Nepal</li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div class="footer-links space-y-4">
+                    <h3 class="text-white font-semibold text-base tracking-wide">Follow Us</h3>
+                    <div class="footer-social flex items-center gap-3">
+                        <a href="#" aria-label="Facebook"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube"
+                            class="w-9 h-9 rounded-lg bg-gray-800 hover:bg-emerald-600 hover:text-white flex items-center justify-center text-gray-400 transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom pt-8 text-center text-sm text-gray-500">
+                <p>© 2026 KisanSathi. | All Rights Reserved. | Created by <a href="https://istatech.com" target="_blank"
+                        rel="noopener" class="text-emerald-400 hover:underline">ISTA TECH</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- To Top Button -->
+    <button id="scrollTopBtn" aria-label="Scroll To Top"
+        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-lg flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>
